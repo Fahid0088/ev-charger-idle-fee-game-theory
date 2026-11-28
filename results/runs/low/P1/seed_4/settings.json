@@ -1,0 +1,40 @@
+{
+  "seed": 4,
+  "demand": "low",
+  "policy": "P1",
+  "fee_per_idle_slot": 2,
+  "rule_override": null,
+  "chargers": 6,
+  "slots": 16,
+  "kwh_per_slot": 3,
+  "days": 60,
+  "input_files": [
+    {
+      "path": "data/seeds/data_seed_4/sessions_public.csv",
+      "rows": 4320,
+      "sha256": "88e71b12fc1ade5d"
+    },
+    {
+      "path": "data/seeds/data_seed_4/drivers_private.csv",
+      "rows": 40,
+      "sha256": "49f0cc4826c68c4e"
+    },
+    {
+      "path": "data/seeds/data_seed_4/chargers.csv",
+      "rows": 6,
+      "sha256": "2626d87ab539d367"
+    },
+    {
+      "path": "data/seeds/data_seed_4/policies.csv",
+      "rows": 4,
+      "sha256": "bfb8e91b500e4ec1"
+    },
+    {
+      "path": "data/seeds/data_seed_4/config.json",
+      "rows": null,
+      "sha256": "0c968283ab1e6117"
+    }
+  ],
+  "code_version": "2026-11-05",
+  "created_at": "2026-11-26T21:51:47"
+}

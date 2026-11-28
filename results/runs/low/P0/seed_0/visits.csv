@@ -1,0 +1,721 @@
+request_id,day,driver_id,type,rule,charger,arrival,departure,request_kwh,start,finish,release,energy_kwh,waiting_slots,action,idle_slots,penalty,utility_before_penalty,utility,fully_served
+low-01-D027,1,D027,flexible,fee_aware,C01,0,6,9,0,3,5,9,0,Hold 2,2,0,22,22,True
+low-01-D033,1,D033,flexible,hold,C02,1,12,18,1,7,9,18,0,Hold 2,2,0,40,40,True
+low-01-D026,1,D026,flexible,release,C03,2,9,9,2,5,5,9,0,Release,0,0,18,18,True
+low-01-D004,1,D004,flexible,reciprocal,C04,3,11,9,3,6,6,9,0,Release,0,0,18,18,True
+low-01-D025,1,D025,urgent,fee_aware,C05,3,7,12,3,7,7,12,0,Release,0,0,36,36,True
+low-01-D002,1,D002,urgent,release,C06,4,14,15,4,9,9,15,0,Release,0,0,45,45,True
+low-01-D029,1,D029,flexible,hold,C01,4,13,12,5,9,11,12,1,Hold 2,2,0,27,27,True
+low-01-D013,1,D013,urgent,reciprocal,C03,5,11,12,5,9,9,12,0,Release,0,0,36,36,True
+low-01-D015,1,D015,urgent,hold,C04,5,13,9,6,9,11,9,1,Hold 2,2,0,26,26,True
+low-01-D028,1,D028,flexible,fee_aware,C05,6,16,15,7,12,14,15,1,Hold 2,2,0,33,33,True
+low-01-D031,1,D031,flexible,fee_aware,NA,6,8,6,NA,NA,NA,0,2,NA,0,0,-2,-2,False
+low-01-D037,1,D037,flexible,release,C02,6,14,15,9,14,14,15,3,Release,0,0,27,27,True
+low-02-D038,2,D038,flexible,hold,C01,0,13,18,0,6,8,18,0,Hold 2,2,0,40,40,True
+low-02-D011,2,D011,urgent,release,C02,1,9,12,1,5,5,12,0,Release,0,0,36,36,True
+low-02-D023,2,D023,flexible,reciprocal,C03,1,4,6,1,3,3,6,0,Release,0,0,12,12,True
+low-02-D032,2,D032,flexible,reciprocal,C04,1,4,9,1,4,4,9,0,Release,0,0,18,18,True
+low-02-D037,2,D037,flexible,release,C05,1,6,6,1,3,3,6,0,Release,0,0,12,12,True
+low-02-D013,2,D013,urgent,reciprocal,C06,2,10,15,2,7,7,15,0,Release,0,0,45,45,True
+low-02-D017,2,D017,flexible,fee_aware,C03,2,11,9,3,6,8,9,1,Hold 2,2,0,21,21,True
+low-02-D002,2,D002,urgent,release,C05,3,13,18,3,9,9,18,0,Release,0,0,54,54,True
+low-02-D024,2,D024,flexible,hold,C04,3,9,12,4,8,9,12,1,Hold 1,1,0,25,25,True
+low-02-D029,2,D029,flexible,hold,C02,3,15,18,5,11,13,18,2,Hold 2,2,0,38,38,True
+low-02-D020,2,D020,flexible,release,C06,6,12,18,7,NA,12,15,1,NA,0,0,29,29,False
+low-02-D031,2,D031,flexible,fee_aware,C01,8,16,18,8,14,16,18,0,Hold 2,2,0,40,40,True
+low-03-D004,3,D004,flexible,reciprocal,C01,0,7,9,0,3,3,9,0,Release,0,0,18,18,True
+low-03-D033,3,D033,flexible,hold,C02,0,2,6,0,2,2,6,0,Release,0,0,12,12,True
+low-03-D012,3,D012,flexible,fee_aware,C03,1,11,12,1,5,7,12,0,Hold 2,2,0,28,28,True
+low-03-D001,3,D001,flexible,fee_aware,C02,2,5,9,2,5,5,9,0,Release,0,0,18,18,True
+low-03-D026,3,D026,flexible,release,C04,2,11,9,2,5,5,9,0,Release,0,0,18,18,True
+low-03-D027,3,D027,flexible,fee_aware,C05,2,13,12,2,6,8,12,0,Hold 2,2,0,28,28,True
+low-03-D019,3,D019,flexible,fee_aware,C01,3,6,9,3,6,6,9,0,Release,0,0,18,18,True
+low-03-D022,3,D022,urgent,release,C06,3,11,18,3,9,9,18,0,Release,0,0,54,54,True
+low-03-D038,3,D038,flexible,hold,C02,3,14,15,5,10,12,15,2,Hold 2,2,0,32,32,True
+low-03-D011,3,D011,urgent,release,C04,4,13,6,5,7,7,6,1,Release,0,0,15,15,True
+low-03-D030,3,D030,flexible,fee_aware,C01,5,12,18,6,12,12,18,1,Release,0,0,35,35,True
+low-03-D016,3,D016,flexible,release,C03,7,16,9,7,10,10,9,0,Release,0,0,18,18,True
+low-04-D004,4,D004,flexible,reciprocal,C01,0,3,6,0,2,2,6,0,Release,0,0,12,12,True
+low-04-D027,4,D027,flexible,fee_aware,C02,0,6,9,0,3,5,9,0,Hold 2,2,0,22,22,True
+low-04-D005,4,D005,flexible,hold,C03,1,9,15,1,6,8,15,0,Hold 2,2,0,34,34,True
+low-04-D013,4,D013,urgent,reciprocal,C01,3,13,18,3,9,9,18,0,Release,0,0,54,54,True
+low-04-D031,4,D031,flexible,fee_aware,C04,3,12,12,3,7,9,12,0,Hold 2,2,0,28,28,True
+low-04-D002,4,D002,urgent,release,C05,4,13,15,4,9,9,15,0,Release,0,0,45,45,True
+low-04-D033,4,D033,flexible,hold,C02,5,16,18,5,11,13,18,0,Hold 2,2,0,40,40,True
+low-04-D035,4,D035,urgent,fee_aware,C06,5,11,9,5,8,10,9,0,Hold 2,2,0,29,29,True
+low-04-D020,4,D020,flexible,release,C03,7,16,9,8,11,11,9,1,Release,0,0,17,17,True
+low-04-D025,4,D025,urgent,fee_aware,C01,8,15,15,9,14,15,15,1,Hold 1,1,0,43,43,True
+low-04-D028,4,D028,flexible,fee_aware,C04,8,11,9,9,NA,11,6,1,NA,0,0,11,11,False
+low-04-D032,4,D032,flexible,reciprocal,C05,8,16,18,9,15,15,18,1,Release,0,0,35,35,True
+low-05-D019,5,D019,flexible,fee_aware,C01,1,11,18,1,7,9,18,0,Hold 2,2,0,40,40,True
+low-05-D037,5,D037,flexible,release,C02,1,10,15,1,6,6,15,0,Release,0,0,30,30,True
+low-05-D024,5,D024,flexible,hold,C03,2,9,6,2,4,6,6,0,Hold 2,2,0,16,16,True
+low-05-D015,5,D015,urgent,hold,C04,3,13,12,3,7,9,12,0,Hold 2,2,0,38,38,True
+low-05-D034,5,D034,flexible,reciprocal,C05,3,9,9,3,6,6,9,0,Release,0,0,18,18,True
+low-05-D023,5,D023,flexible,reciprocal,C06,4,12,12,4,8,8,12,0,Release,0,0,24,24,True
+low-05-D032,5,D032,flexible,reciprocal,C02,4,12,18,6,12,12,18,2,Release,0,0,34,34,True
+low-05-D005,5,D005,flexible,hold,C03,6,16,12,6,10,12,12,0,Hold 2,2,0,28,28,True
+low-05-D026,5,D026,flexible,release,C05,6,12,15,6,11,11,15,0,Release,0,0,30,30,True
+low-05-D028,5,D028,flexible,fee_aware,NA,6,8,6,NA,NA,NA,0,2,NA,0,0,-2,-2,False
+low-05-D011,5,D011,urgent,release,C06,7,12,9,8,11,11,9,1,Release,0,0,24,24,True
+low-05-D029,5,D029,flexible,hold,C01,8,16,12,9,13,15,12,1,Hold 2,2,0,27,27,True
+low-06-D009,6,D009,urgent,hold,C01,0,12,15,0,5,7,15,0,Hold 2,2,0,47,47,True
+low-06-D018,6,D018,flexible,release,C02,0,6,15,0,5,5,15,0,Release,0,0,30,30,True
+low-06-D019,6,D019,flexible,fee_aware,C03,0,10,12,0,4,6,12,0,Hold 2,2,0,28,28,True
+low-06-D035,6,D035,urgent,fee_aware,C04,1,11,12,1,5,7,12,0,Hold 2,2,0,38,38,True
+low-06-D005,6,D005,flexible,hold,C05,2,10,18,2,8,10,18,0,Hold 2,2,0,40,40,True
+low-06-D040,6,D040,flexible,release,C06,2,11,6,2,4,4,6,0,Release,0,0,12,12,True
+low-06-D017,6,D017,flexible,fee_aware,C06,4,8,9,4,7,8,9,0,Hold 1,1,0,20,20,True
+low-06-D033,6,D033,flexible,hold,C02,4,13,6,5,7,9,6,1,Hold 2,2,0,15,15,True
+low-06-D037,6,D037,flexible,release,C03,4,11,18,6,NA,11,15,2,NA,0,0,28,28,False
+low-06-D011,6,D011,urgent,release,C01,5,10,15,7,NA,10,9,2,NA,0,0,21,21,False
+low-06-D015,6,D015,urgent,hold,C04,6,16,9,7,10,12,9,1,Hold 2,2,0,26,26,True
+low-06-D039,6,D039,urgent,hold,C06,8,16,15,8,13,15,15,0,Hold 2,2,0,47,47,True
+low-07-D012,7,D012,flexible,fee_aware,C01,0,7,12,0,4,6,12,0,Hold 2,2,0,28,28,True
+low-07-D031,7,D031,flexible,fee_aware,C02,1,11,9,1,4,6,9,0,Hold 2,2,0,22,22,True
+low-07-D001,7,D001,flexible,fee_aware,C03,2,9,18,2,8,9,18,0,Hold 1,1,0,38,38,True
+low-07-D003,7,D003,flexible,reciprocal,C04,2,5,6,2,4,4,6,0,Release,0,0,12,12,True
+low-07-D006,7,D006,flexible,reciprocal,C05,3,9,15,3,8,8,15,0,Release,0,0,30,30,True
+low-07-D039,7,D039,urgent,hold,C06,3,13,15,3,8,10,15,0,Hold 2,2,0,47,47,True
+low-07-D040,7,D040,flexible,release,C04,3,15,18,4,10,10,18,1,Release,0,0,35,35,True
+low-07-D007,7,D007,urgent,reciprocal,C01,4,11,12,6,10,10,12,2,Release,0,0,30,30,True
+low-07-D038,7,D038,flexible,hold,C02,4,10,18,6,NA,10,12,2,NA,0,0,22,22,False
+low-07-D015,7,D015,urgent,hold,C05,5,11,12,8,NA,11,9,3,NA,0,0,18,18,False
+low-07-D033,7,D033,flexible,hold,C03,5,11,12,9,NA,11,6,4,NA,0,0,8,8,False
+low-07-D028,7,D028,flexible,fee_aware,C01,7,12,6,10,12,12,6,3,Release,0,0,9,9,True
+low-08-D008,8,D008,urgent,reciprocal,C01,1,7,12,1,5,5,12,0,Release,0,0,36,36,True
+low-08-D022,8,D022,urgent,release,C02,1,11,15,1,6,6,15,0,Release,0,0,45,45,True
+low-08-D024,8,D024,flexible,hold,C03,1,5,12,1,5,5,12,0,Release,0,0,24,24,True
+low-08-D026,8,D026,flexible,release,C04,1,3,6,1,3,3,6,0,Release,0,0,12,12,True
+low-08-D007,8,D007,urgent,reciprocal,C05,2,12,12,2,6,6,12,0,Release,0,0,36,36,True
+low-08-D013,8,D013,urgent,reciprocal,C06,2,10,9,2,5,5,9,0,Release,0,0,27,27,True
+low-08-D023,8,D023,flexible,reciprocal,C04,3,12,6,3,5,5,6,0,Release,0,0,12,12,True
+low-08-D038,8,D038,flexible,hold,C01,3,10,18,5,NA,10,15,2,NA,0,0,28,28,False
+low-08-D009,8,D009,urgent,hold,C03,4,9,15,5,NA,9,12,1,NA,0,0,33,33,False
+low-08-D014,8,D014,urgent,release,C02,8,14,18,8,14,14,18,0,Release,0,0,54,54,True
+low-08-D018,8,D018,flexible,release,C04,8,16,12,8,12,12,12,0,Release,0,0,24,24,True
+low-08-D036,8,D036,flexible,hold,C05,8,16,15,8,13,15,15,0,Hold 2,2,0,34,34,True
+low-09-D015,9,D015,urgent,hold,C01,0,9,18,0,6,8,18,0,Hold 2,2,0,56,56,True
+low-09-D030,9,D030,flexible,fee_aware,C02,0,8,6,0,2,4,6,0,Hold 2,2,0,16,16,True
+low-09-D005,9,D005,flexible,hold,C03,1,12,15,1,6,8,15,0,Hold 2,2,0,34,34,True
+low-09-D006,9,D006,flexible,reciprocal,C04,2,13,12,2,6,6,12,0,Release,0,0,24,24,True
+low-09-D008,9,D008,urgent,reciprocal,C05,2,11,15,2,7,7,15,0,Release,0,0,45,45,True
+low-09-D012,9,D012,flexible,fee_aware,C06,2,10,12,2,6,8,12,0,Hold 2,2,0,28,28,True
+low-09-D002,9,D002,urgent,release,C02,3,14,12,4,8,8,12,1,Release,0,0,33,33,True
+low-09-D004,9,D004,flexible,reciprocal,C04,3,16,18,6,12,12,18,3,Release,0,0,33,33,True
+low-09-D023,9,D023,flexible,reciprocal,C05,3,8,12,7,NA,8,3,4,NA,0,0,2,2,False
+low-09-D029,9,D029,flexible,hold,C01,5,12,6,8,10,12,6,3,Hold 2,2,0,13,13,True
+low-09-D014,9,D014,urgent,release,C02,7,11,9,8,11,11,9,1,Release,0,0,24,24,True
+low-09-D033,9,D033,flexible,hold,C03,8,14,9,8,11,13,9,0,Hold 2,2,0,22,22,True
+low-10-D039,10,D039,urgent,hold,C01,0,10,15,0,5,7,15,0,Hold 2,2,0,47,47,True
+low-10-D012,10,D012,flexible,fee_aware,C02,1,13,18,1,7,9,18,0,Hold 2,2,0,40,40,True
+low-10-D013,10,D013,urgent,reciprocal,C03,1,7,12,1,5,5,12,0,Release,0,0,36,36,True
+low-10-D024,10,D024,flexible,hold,C04,2,9,9,2,5,7,9,0,Hold 2,2,0,22,22,True
+low-10-D004,10,D004,flexible,reciprocal,C05,3,11,15,3,8,9,15,0,Hold 1,1,0,32,32,True
+low-10-D022,10,D022,urgent,release,C06,3,13,15,3,8,8,15,0,Release,0,0,45,45,True
+low-10-D032,10,D032,flexible,reciprocal,C03,4,16,15,5,10,10,15,1,Release,0,0,29,29,True
+low-10-D031,10,D031,flexible,fee_aware,C01,5,15,15,7,12,14,15,2,Hold 2,2,0,32,32,True
+low-10-D002,10,D002,urgent,release,C04,6,10,12,7,NA,10,9,1,NA,0,0,24,24,False
+low-10-D005,10,D005,flexible,hold,C06,6,16,18,8,14,16,18,2,Hold 2,2,0,38,38,True
+low-10-D011,10,D011,urgent,release,C02,8,16,18,9,15,15,18,1,Release,0,0,51,51,True
+low-10-D028,10,D028,flexible,fee_aware,C05,8,12,12,9,NA,12,9,1,NA,0,0,17,17,False
+low-11-D027,11,D027,flexible,fee_aware,C01,0,9,9,0,3,5,9,0,Hold 2,2,0,22,22,True
+low-11-D010,11,D010,flexible,reciprocal,C02,1,10,15,1,6,6,15,0,Release,0,0,30,30,True
+low-11-D020,11,D020,flexible,release,C03,1,11,12,1,5,5,12,0,Release,0,0,24,24,True
+low-11-D022,11,D022,urgent,release,C04,1,10,6,1,3,3,6,0,Release,0,0,18,18,True
+low-11-D030,11,D030,flexible,fee_aware,C05,1,7,15,1,6,7,15,0,Hold 1,1,0,32,32,True
+low-11-D004,11,D004,flexible,reciprocal,C06,2,8,15,2,7,7,15,0,Release,0,0,30,30,True
+low-11-D017,11,D017,flexible,fee_aware,C04,2,13,12,3,7,9,12,1,Hold 2,2,0,27,27,True
+low-11-D031,11,D031,flexible,fee_aware,C01,3,8,15,5,NA,8,9,2,NA,0,0,16,16,False
+low-11-D011,11,D011,urgent,release,C03,4,10,18,5,NA,10,15,1,NA,0,0,42,42,False
+low-11-D005,11,D005,flexible,hold,C02,5,16,18,6,12,14,18,1,Hold 2,2,0,39,39,True
+low-11-D026,11,D026,flexible,release,C05,6,15,18,7,13,13,18,1,Release,0,0,35,35,True
+low-11-D003,11,D003,flexible,reciprocal,C06,7,16,18,7,13,13,18,0,Release,0,0,36,36,True
+low-12-D005,12,D005,flexible,hold,C01,1,7,9,1,4,6,9,0,Hold 2,2,0,22,22,True
+low-12-D017,12,D017,flexible,fee_aware,C02,1,13,18,1,7,9,18,0,Hold 2,2,0,40,40,True
+low-12-D001,12,D001,flexible,fee_aware,C03,2,9,12,2,6,8,12,0,Hold 2,2,0,28,28,True
+low-12-D016,12,D016,flexible,release,C04,2,10,18,2,8,8,18,0,Release,0,0,36,36,True
+low-12-D018,12,D018,flexible,release,C05,2,14,18,2,8,8,18,0,Release,0,0,36,36,True
+low-12-D039,12,D039,urgent,hold,C06,2,7,12,2,6,7,12,0,Hold 1,1,0,37,37,True
+low-12-D014,12,D014,urgent,release,C01,4,16,18,6,12,12,18,2,Release,0,0,48,48,True
+low-12-D040,12,D040,flexible,release,C06,4,14,18,7,13,13,18,3,Release,0,0,33,33,True
+low-12-D002,12,D002,urgent,release,C03,5,11,18,8,NA,11,9,3,NA,0,0,18,18,False
+low-12-D036,12,D036,flexible,hold,C04,5,11,12,8,NA,11,9,3,NA,0,0,15,15,False
+low-12-D022,12,D022,urgent,release,C05,8,16,18,8,14,14,18,0,Release,0,0,54,54,True
+low-12-D025,12,D025,urgent,fee_aware,C02,8,14,6,9,11,13,6,1,Hold 2,2,0,17,17,True
+low-13-D019,13,D019,flexible,fee_aware,C01,0,5,12,0,4,5,12,0,Hold 1,1,0,26,26,True
+low-13-D035,13,D035,urgent,fee_aware,C02,0,7,18,0,6,7,18,0,Hold 1,1,0,55,55,True
+low-13-D007,13,D007,urgent,reciprocal,C03,1,9,6,1,3,3,6,0,Release,0,0,18,18,True
+low-13-D026,13,D026,flexible,release,C04,1,7,9,1,4,4,9,0,Release,0,0,18,18,True
+low-13-D025,13,D025,urgent,fee_aware,C05,2,10,9,2,5,7,9,0,Hold 2,2,0,29,29,True
+low-13-D013,13,D013,urgent,reciprocal,C03,3,11,12,3,7,7,12,0,Release,0,0,36,36,True
+low-13-D030,13,D030,flexible,fee_aware,C06,3,13,18,3,9,11,18,0,Hold 2,2,0,40,40,True
+low-13-D038,13,D038,flexible,hold,C04,3,12,6,4,6,8,6,1,Hold 2,2,0,15,15,True
+low-13-D012,13,D012,flexible,fee_aware,C01,5,14,6,5,7,9,6,0,Hold 2,2,0,16,16,True
+low-13-D039,13,D039,urgent,hold,C02,5,8,6,7,NA,8,3,2,NA,0,0,3,3,False
+low-13-D017,13,D017,flexible,fee_aware,C03,7,13,18,7,13,13,18,0,Release,0,0,36,36,True
+low-13-D022,13,D022,urgent,release,C05,7,12,9,7,10,10,9,0,Release,0,0,27,27,True
+low-14-D008,14,D008,urgent,reciprocal,C01,0,9,15,0,5,5,15,0,Release,0,0,45,45,True
+low-14-D015,14,D015,urgent,hold,C02,0,5,15,0,5,5,15,0,Release,0,0,45,45,True
+low-14-D036,14,D036,flexible,hold,C03,0,5,6,0,2,4,6,0,Hold 2,2,0,16,16,True
+low-14-D012,14,D012,flexible,fee_aware,C04,1,7,12,1,5,7,12,0,Hold 2,2,0,28,28,True
+low-14-D010,14,D010,flexible,reciprocal,C05,2,10,12,2,6,6,12,0,Release,0,0,24,24,True
+low-14-D028,14,D028,flexible,fee_aware,C06,3,7,12,3,7,7,12,0,Release,0,0,24,24,True
+low-14-D031,14,D031,flexible,fee_aware,C03,3,11,15,4,9,11,15,1,Hold 2,2,0,33,33,True
+low-14-D035,14,D035,urgent,fee_aware,C01,3,6,9,5,NA,6,3,2,NA,0,0,3,3,False
+low-14-D017,14,D017,flexible,fee_aware,C02,4,11,15,5,10,11,15,1,Hold 1,1,0,31,31,True
+low-14-D011,14,D011,urgent,release,C01,7,14,6,7,9,9,6,0,Release,0,0,18,18,True
+low-14-D024,14,D024,flexible,hold,C04,7,9,6,7,9,9,6,0,Release,0,0,12,12,True
+low-14-D038,14,D038,flexible,hold,C05,7,11,6,7,9,11,6,0,Hold 2,2,0,16,16,True
+low-15-D015,15,D015,urgent,hold,C01,0,5,12,0,4,5,12,0,Hold 1,1,0,37,37,True
+low-15-D012,15,D012,flexible,fee_aware,C02,1,5,12,1,5,5,12,0,Release,0,0,24,24,True
+low-15-D026,15,D026,flexible,release,C03,1,11,18,1,7,7,18,0,Release,0,0,36,36,True
+low-15-D011,15,D011,urgent,release,C04,2,9,12,2,6,6,12,0,Release,0,0,36,36,True
+low-15-D034,15,D034,flexible,reciprocal,C05,2,7,15,2,7,7,15,0,Release,0,0,30,30,True
+low-15-D038,15,D038,flexible,hold,C06,2,5,9,2,5,5,9,0,Release,0,0,18,18,True
+low-15-D027,15,D027,flexible,fee_aware,C01,3,15,15,5,10,12,15,2,Hold 2,2,0,32,32,True
+low-15-D006,15,D006,flexible,reciprocal,C02,4,9,12,5,9,9,12,1,Release,0,0,23,23,True
+low-15-D007,15,D007,urgent,reciprocal,C06,4,13,15,5,10,10,15,1,Release,0,0,42,42,True
+low-15-D023,15,D023,flexible,reciprocal,C04,4,11,6,6,8,9,6,2,Hold 1,1,0,12,12,True
+low-15-D036,15,D036,flexible,hold,C03,4,8,6,7,NA,8,3,3,NA,0,0,3,3,False
+low-15-D004,15,D004,flexible,reciprocal,C05,7,16,9,7,10,10,9,0,Release,0,0,18,18,True
+low-16-D021,16,D021,flexible,hold,C01,0,6,15,0,5,6,15,0,Hold 1,1,0,32,32,True
+low-16-D030,16,D030,flexible,fee_aware,C02,1,8,15,1,6,8,15,0,Hold 2,2,0,34,34,True
+low-16-D034,16,D034,flexible,reciprocal,C03,1,6,12,1,5,5,12,0,Release,0,0,24,24,True
+low-16-D012,16,D012,flexible,fee_aware,C04,2,6,9,2,5,6,9,0,Hold 1,1,0,20,20,True
+low-16-D031,16,D031,flexible,fee_aware,C05,2,12,9,2,5,7,9,0,Hold 2,2,0,22,22,True
+low-16-D016,16,D016,flexible,release,C06,3,11,12,3,7,7,12,0,Release,0,0,24,24,True
+low-16-D011,16,D011,urgent,release,C03,4,14,9,5,8,8,9,1,Release,0,0,24,24,True
+low-16-D029,16,D029,flexible,hold,C01,4,13,12,6,10,12,12,2,Hold 2,2,0,26,26,True
+low-16-D036,16,D036,flexible,hold,C04,4,14,9,6,9,11,9,2,Hold 2,2,0,20,20,True
+low-16-D033,16,D033,flexible,hold,C05,6,14,9,7,10,12,9,1,Hold 2,2,0,21,21,True
+low-16-D003,16,D003,flexible,reciprocal,C02,8,14,18,8,14,14,18,0,Release,0,0,36,36,True
+low-16-D010,16,D010,flexible,reciprocal,C03,8,16,18,8,14,14,18,0,Release,0,0,36,36,True
+low-17-D026,17,D026,flexible,release,C01,0,3,9,0,3,3,9,0,Release,0,0,18,18,True
+low-17-D027,17,D027,flexible,fee_aware,C02,1,5,6,1,3,5,6,0,Hold 2,2,0,16,16,True
+low-17-D028,17,D028,flexible,fee_aware,C03,1,6,6,1,3,5,6,0,Hold 2,2,0,16,16,True
+low-17-D006,17,D006,flexible,reciprocal,C01,4,14,18,4,10,10,18,0,Release,0,0,36,36,True
+low-17-D004,17,D004,flexible,reciprocal,C02,5,12,12,5,9,9,12,0,Release,0,0,24,24,True
+low-17-D013,17,D013,urgent,reciprocal,C03,5,14,9,5,8,8,9,0,Release,0,0,27,27,True
+low-17-D040,17,D040,flexible,release,C04,5,14,6,5,7,7,6,0,Release,0,0,12,12,True
+low-17-D009,17,D009,urgent,hold,C05,6,16,18,6,12,14,18,0,Hold 2,2,0,56,56,True
+low-17-D001,17,D001,flexible,fee_aware,C04,7,15,6,7,9,11,6,0,Hold 2,2,0,16,16,True
+low-17-D039,17,D039,urgent,hold,C06,7,16,12,7,11,13,12,0,Hold 2,2,0,38,38,True
+low-17-D005,17,D005,flexible,hold,C03,8,16,15,8,13,15,15,0,Hold 2,2,0,34,34,True
+low-17-D007,17,D007,urgent,reciprocal,C02,8,15,9,9,12,12,9,1,Release,0,0,24,24,True
+low-18-D001,18,D001,flexible,fee_aware,C01,0,6,12,0,4,6,12,0,Hold 2,2,0,28,28,True
+low-18-D009,18,D009,urgent,hold,C02,0,7,6,0,2,4,6,0,Hold 2,2,0,20,20,True
+low-18-D006,18,D006,flexible,reciprocal,C03,2,5,6,2,4,4,6,0,Release,0,0,12,12,True
+low-18-D012,18,D012,flexible,fee_aware,C04,2,13,18,2,8,10,18,0,Hold 2,2,0,40,40,True
+low-18-D021,18,D021,flexible,hold,C05,2,12,18,2,8,10,18,0,Hold 2,2,0,40,40,True
+low-18-D039,18,D039,urgent,hold,C06,2,11,6,2,4,6,6,0,Hold 2,2,0,20,20,True
+low-18-D033,18,D033,flexible,hold,C02,3,15,15,4,9,11,15,1,Hold 2,2,0,33,33,True
+low-18-D035,18,D035,urgent,fee_aware,C03,3,11,18,4,10,11,18,1,Hold 1,1,0,52,52,True
+low-18-D015,18,D015,urgent,hold,C01,4,15,12,6,10,12,12,2,Hold 2,2,0,32,32,True
+low-18-D016,18,D016,flexible,release,C06,6,16,9,6,9,9,9,0,Release,0,0,18,18,True
+low-18-D031,18,D031,flexible,fee_aware,C06,6,16,18,9,15,16,18,3,Hold 1,1,0,35,35,True
+low-18-D036,18,D036,flexible,hold,C04,6,11,6,10,NA,11,3,4,NA,0,0,2,2,False
+low-19-D021,19,D021,flexible,hold,C01,0,5,15,0,5,5,15,0,Release,0,0,30,30,True
+low-19-D005,19,D005,flexible,hold,C02,2,9,15,2,7,9,15,0,Hold 2,2,0,34,34,True
+low-19-D019,19,D019,flexible,fee_aware,C03,2,10,9,2,5,7,9,0,Hold 2,2,0,22,22,True
+low-19-D037,19,D037,flexible,release,C04,2,7,15,2,7,7,15,0,Release,0,0,30,30,True
+low-19-D039,19,D039,urgent,hold,C05,3,10,9,3,6,8,9,0,Hold 2,2,0,29,29,True
+low-19-D017,19,D017,flexible,fee_aware,C06,4,14,18,4,10,12,18,0,Hold 2,2,0,40,40,True
+low-19-D027,19,D027,flexible,fee_aware,C01,4,7,9,5,NA,7,6,1,NA,0,0,11,11,False
+low-19-D038,19,D038,flexible,hold,C01,4,12,15,7,12,12,15,3,Release,0,0,27,27,True
+low-19-D003,19,D003,flexible,reciprocal,NA,5,7,6,NA,NA,NA,0,2,NA,0,0,-2,-2,False
+low-19-D011,19,D011,urgent,release,C03,6,10,12,7,NA,10,9,1,NA,0,0,24,24,False
+low-19-D031,19,D031,flexible,fee_aware,C04,6,11,15,7,NA,11,12,1,NA,0,0,23,23,False
+low-19-D033,19,D033,flexible,hold,C05,7,10,6,8,10,10,6,1,Release,0,0,11,11,True
+low-20-D009,20,D009,urgent,hold,C01,0,5,9,0,3,5,9,0,Hold 2,2,0,29,29,True
+low-20-D029,20,D029,flexible,hold,C02,0,9,12,0,4,6,12,0,Hold 2,2,0,28,28,True
+low-20-D003,20,D003,flexible,reciprocal,C03,1,12,12,1,5,6,12,0,Hold 1,1,0,26,26,True
+low-20-D035,20,D035,urgent,fee_aware,C04,1,8,9,1,4,6,9,0,Hold 2,2,0,29,29,True
+low-20-D007,20,D007,urgent,reciprocal,C05,2,5,9,2,5,5,9,0,Release,0,0,27,27,True
+low-20-D023,20,D023,flexible,reciprocal,C06,2,7,6,2,4,4,6,0,Release,0,0,12,12,True
+low-20-D036,20,D036,flexible,hold,C06,2,7,6,4,6,7,6,2,Hold 1,1,0,12,12,True
+low-20-D006,20,D006,flexible,reciprocal,C01,3,10,15,5,10,10,15,2,Release,0,0,28,28,True
+low-20-D011,20,D011,urgent,release,C05,5,13,18,5,11,11,18,0,Release,0,0,54,54,True
+low-20-D013,20,D013,urgent,reciprocal,C02,6,14,9,6,9,9,9,0,Release,0,0,27,27,True
+low-20-D021,20,D021,flexible,hold,C03,8,16,6,8,10,12,6,0,Hold 2,2,0,16,16,True
+low-20-D037,20,D037,flexible,release,C04,8,16,12,8,12,12,12,0,Release,0,0,24,24,True
+low-21-D001,21,D001,flexible,fee_aware,C01,0,6,9,0,3,5,9,0,Hold 2,2,0,22,22,True
+low-21-D006,21,D006,flexible,reciprocal,C02,1,9,9,1,4,4,9,0,Release,0,0,18,18,True
+low-21-D040,21,D040,flexible,release,C03,1,10,9,1,4,4,9,0,Release,0,0,18,18,True
+low-21-D007,21,D007,urgent,reciprocal,C04,2,11,12,2,6,6,12,0,Release,0,0,36,36,True
+low-21-D010,21,D010,flexible,reciprocal,C05,2,4,6,2,4,4,6,0,Release,0,0,12,12,True
+low-21-D035,21,D035,urgent,fee_aware,C06,2,13,18,2,8,10,18,0,Hold 2,2,0,56,56,True
+low-21-D037,21,D037,flexible,release,C02,4,11,12,4,8,8,12,0,Release,0,0,24,24,True
+low-21-D002,21,D002,urgent,release,C01,5,12,15,5,10,10,15,0,Release,0,0,45,45,True
+low-21-D025,21,D025,urgent,fee_aware,C03,5,8,9,5,8,8,9,0,Release,0,0,27,27,True
+low-21-D032,21,D032,flexible,reciprocal,C04,6,15,12,6,10,10,12,0,Release,0,0,24,24,True
+low-21-D009,21,D009,urgent,hold,C05,7,15,6,7,9,11,6,0,Hold 2,2,0,20,20,True
+low-21-D038,21,D038,flexible,hold,C02,8,16,15,8,13,15,15,0,Hold 2,2,0,34,34,True
+low-22-D036,22,D036,flexible,hold,C01,0,3,9,0,3,3,9,0,Release,0,0,18,18,True
+low-22-D016,22,D016,flexible,release,C02,1,7,18,1,7,7,18,0,Release,0,0,36,36,True
+low-22-D026,22,D026,flexible,release,C03,1,10,18,1,7,7,18,0,Release,0,0,36,36,True
+low-22-D012,22,D012,flexible,fee_aware,C04,2,12,9,2,5,7,9,0,Hold 2,2,0,22,22,True
+low-22-D023,22,D023,flexible,reciprocal,C05,2,13,18,2,8,8,18,0,Release,0,0,36,36,True
+low-22-D001,22,D001,flexible,fee_aware,C01,3,7,6,3,5,7,6,0,Hold 2,2,0,16,16,True
+low-22-D004,22,D004,flexible,reciprocal,C06,3,8,15,3,8,8,15,0,Release,0,0,30,30,True
+low-22-D017,22,D017,flexible,fee_aware,C01,3,9,15,7,NA,9,6,4,NA,0,0,8,8,False
+low-22-D031,22,D031,flexible,fee_aware,C02,3,10,18,7,NA,10,9,4,NA,0,0,14,14,False
+low-22-D037,22,D037,flexible,release,NA,3,6,9,NA,NA,NA,0,3,NA,0,0,-3,-3,False
+low-22-D005,22,D005,flexible,hold,C03,6,12,12,7,11,12,12,1,Hold 1,1,0,25,25,True
+low-22-D032,22,D032,flexible,reciprocal,C04,7,16,18,7,13,13,18,0,Release,0,0,36,36,True
+low-23-D006,23,D006,flexible,reciprocal,C01,0,7,15,0,5,5,15,0,Release,0,0,30,30,True
+low-23-D009,23,D009,urgent,hold,C02,1,8,12,1,5,7,12,0,Hold 2,2,0,38,38,True
+low-23-D036,23,D036,flexible,hold,C03,1,6,15,1,6,6,15,0,Release,0,0,30,30,True
+low-23-D007,23,D007,urgent,reciprocal,C04,2,10,9,2,5,5,9,0,Release,0,0,27,27,True
+low-23-D008,23,D008,urgent,reciprocal,C05,2,12,12,2,6,6,12,0,Release,0,0,36,36,True
+low-23-D023,23,D023,flexible,reciprocal,C06,2,12,15,2,7,7,15,0,Release,0,0,30,30,True
+low-23-D017,23,D017,flexible,fee_aware,C01,3,8,9,5,8,8,9,2,Release,0,0,16,16,True
+low-23-D024,23,D024,flexible,hold,C04,3,16,18,5,11,13,18,2,Hold 2,2,0,38,38,True
+low-23-D014,23,D014,urgent,release,C03,4,9,15,6,NA,9,9,2,NA,0,0,21,21,False
+low-23-D019,23,D019,flexible,fee_aware,C05,4,8,12,6,NA,8,6,2,NA,0,0,10,10,False
+low-23-D011,23,D011,urgent,release,C02,6,10,9,7,10,10,9,1,Release,0,0,24,24,True
+low-23-D025,23,D025,urgent,fee_aware,C01,8,13,12,8,12,13,12,0,Hold 1,1,0,37,37,True
+low-24-D006,24,D006,flexible,reciprocal,C01,0,2,6,0,2,2,6,0,Release,0,0,12,12,True
+low-24-D018,24,D018,flexible,release,C02,0,3,9,0,3,3,9,0,Release,0,0,18,18,True
+low-24-D026,24,D026,flexible,release,C03,0,8,15,0,5,5,15,0,Release,0,0,30,30,True
+low-24-D002,24,D002,urgent,release,C04,1,6,12,1,5,5,12,0,Release,0,0,36,36,True
+low-24-D020,24,D020,flexible,release,C05,1,12,12,1,5,5,12,0,Release,0,0,24,24,True
+low-24-D019,24,D019,flexible,fee_aware,C01,2,12,15,2,7,9,15,0,Hold 2,2,0,34,34,True
+low-24-D034,24,D034,flexible,reciprocal,C06,2,9,12,2,6,6,12,0,Release,0,0,24,24,True
+low-24-D040,24,D040,flexible,release,C02,2,9,12,3,7,7,12,1,Release,0,0,23,23,True
+low-24-D013,24,D013,urgent,reciprocal,C03,3,10,15,5,10,10,15,2,Release,0,0,39,39,True
+low-24-D022,24,D022,urgent,release,C04,3,8,6,5,7,7,6,2,Release,0,0,12,12,True
+low-24-D031,24,D031,flexible,fee_aware,C05,3,15,15,5,10,12,15,2,Hold 2,2,0,32,32,True
+low-24-D008,24,D008,urgent,reciprocal,C06,4,14,15,6,11,11,15,2,Release,0,0,39,39,True
+low-25-D031,25,D031,flexible,fee_aware,C01,0,5,12,0,4,5,12,0,Hold 1,1,0,26,26,True
+low-25-D033,25,D033,flexible,hold,C02,0,10,15,0,5,7,15,0,Hold 2,2,0,34,34,True
+low-25-D035,25,D035,urgent,fee_aware,C03,0,10,9,0,3,5,9,0,Hold 2,2,0,29,29,True
+low-25-D028,25,D028,flexible,fee_aware,C04,1,8,12,1,5,7,12,0,Hold 2,2,0,28,28,True
+low-25-D002,25,D002,urgent,release,C05,3,14,15,3,8,8,15,0,Release,0,0,45,45,True
+low-25-D034,25,D034,flexible,reciprocal,C06,3,8,6,3,5,5,6,0,Release,0,0,12,12,True
+low-25-D006,25,D006,flexible,reciprocal,C01,4,8,12,5,NA,8,9,1,NA,0,0,17,17,False
+low-25-D017,25,D017,flexible,fee_aware,C03,4,8,9,5,8,8,9,1,Release,0,0,17,17,True
+low-25-D029,25,D029,flexible,hold,C06,4,9,12,5,9,9,12,1,Release,0,0,23,23,True
+low-25-D010,25,D010,flexible,reciprocal,C02,5,14,15,7,12,12,15,2,Release,0,0,28,28,True
+low-25-D021,25,D021,flexible,hold,C01,8,14,12,8,12,14,12,0,Hold 2,2,0,28,28,True
+low-25-D026,25,D026,flexible,release,C03,8,16,15,8,13,13,15,0,Release,0,0,30,30,True
+low-26-D034,26,D034,flexible,reciprocal,C01,0,10,9,0,3,3,9,0,Release,0,0,18,18,True
+low-26-D022,26,D022,urgent,release,C02,1,10,15,1,6,6,15,0,Release,0,0,45,45,True
+low-26-D029,26,D029,flexible,hold,C03,1,3,6,1,3,3,6,0,Release,0,0,12,12,True
+low-26-D009,26,D009,urgent,hold,C04,2,9,6,2,4,6,6,0,Hold 2,2,0,20,20,True
+low-26-D018,26,D018,flexible,release,C05,2,7,12,2,6,6,12,0,Release,0,0,24,24,True
+low-26-D001,26,D001,flexible,fee_aware,C01,3,6,6,3,5,6,6,0,Hold 1,1,0,14,14,True
+low-26-D003,26,D003,flexible,reciprocal,C03,3,8,9,3,6,6,9,0,Release,0,0,18,18,True
+low-26-D025,26,D025,urgent,fee_aware,C06,3,5,6,3,5,5,6,0,Release,0,0,18,18,True
+low-26-D036,26,D036,flexible,hold,C06,4,14,18,5,11,13,18,1,Hold 2,2,0,39,39,True
+low-26-D040,26,D040,flexible,release,C01,4,13,15,6,11,11,15,2,Release,0,0,28,28,True
+low-26-D020,26,D020,flexible,release,C02,8,14,9,8,11,11,9,0,Release,0,0,18,18,True
+low-26-D023,26,D023,flexible,reciprocal,C03,8,16,15,8,13,13,15,0,Release,0,0,30,30,True
+low-27-D036,27,D036,flexible,hold,C01,0,11,18,0,6,8,18,0,Hold 2,2,0,40,40,True
+low-27-D008,27,D008,urgent,reciprocal,C02,1,8,18,1,7,7,18,0,Release,0,0,54,54,True
+low-27-D017,27,D017,flexible,fee_aware,C03,1,12,12,1,5,7,12,0,Hold 2,2,0,28,28,True
+low-27-D024,27,D024,flexible,hold,C04,2,13,12,2,6,8,12,0,Hold 2,2,0,28,28,True
+low-27-D028,27,D028,flexible,fee_aware,C05,2,9,9,2,5,7,9,0,Hold 2,2,0,22,22,True
+low-27-D040,27,D040,flexible,release,C06,2,9,12,2,6,6,12,0,Release,0,0,24,24,True
+low-27-D010,27,D010,flexible,reciprocal,C06,3,11,9,6,9,9,9,3,Release,0,0,15,15,True
+low-27-D018,27,D018,flexible,release,C02,4,16,18,7,13,13,18,3,Release,0,0,33,33,True
+low-27-D030,27,D030,flexible,fee_aware,NA,4,7,9,NA,NA,NA,0,3,NA,0,0,-3,-3,False
+low-27-D037,27,D037,flexible,release,C03,5,15,15,7,12,12,15,2,Release,0,0,28,28,True
+low-27-D001,27,D001,flexible,fee_aware,C05,6,12,6,7,9,11,6,1,Hold 2,2,0,15,15,True
+low-27-D021,27,D021,flexible,hold,C01,8,11,9,8,11,11,9,0,Release,0,0,18,18,True
+low-28-D015,28,D015,urgent,hold,C01,0,9,6,0,2,4,6,0,Hold 2,2,0,20,20,True
+low-28-D004,28,D004,flexible,reciprocal,C02,1,6,6,1,3,3,6,0,Release,0,0,12,12,True
+low-28-D001,28,D001,flexible,fee_aware,C03,2,7,6,2,4,6,6,0,Hold 2,2,0,16,16,True
+low-28-D012,28,D012,flexible,fee_aware,C04,2,8,12,2,6,8,12,0,Hold 2,2,0,28,28,True
+low-28-D035,28,D035,urgent,fee_aware,C05,2,12,15,2,7,9,15,0,Hold 2,2,0,47,47,True
+low-28-D021,28,D021,flexible,hold,C02,3,12,15,3,8,10,15,0,Hold 2,2,0,34,34,True
+low-28-D026,28,D026,flexible,release,C06,3,12,18,3,9,9,18,0,Release,0,0,36,36,True
+low-28-D040,28,D040,flexible,release,C01,3,7,6,4,6,6,6,1,Release,0,0,11,11,True
+low-28-D007,28,D007,urgent,reciprocal,C01,4,8,6,6,8,8,6,2,Release,0,0,12,12,True
+low-28-D019,28,D019,flexible,fee_aware,C03,5,10,9,6,9,10,9,1,Hold 1,1,0,19,19,True
+low-28-D018,28,D018,flexible,release,C01,7,14,9,8,11,11,9,1,Release,0,0,17,17,True
+low-28-D028,28,D028,flexible,fee_aware,C04,8,16,9,8,11,13,9,0,Hold 2,2,0,22,22,True
+low-29-D010,29,D010,flexible,reciprocal,C01,0,4,9,0,3,4,9,0,Hold 1,1,0,20,20,True
+low-29-D004,29,D004,flexible,reciprocal,C02,1,9,12,1,5,5,12,0,Release,0,0,24,24,True
+low-29-D007,29,D007,urgent,reciprocal,C03,1,10,18,1,7,7,18,0,Release,0,0,54,54,True
+low-29-D008,29,D008,urgent,reciprocal,C04,3,9,6,3,5,5,6,0,Release,0,0,18,18,True
+low-29-D019,29,D019,flexible,fee_aware,C05,3,14,18,3,9,11,18,0,Hold 2,2,0,40,40,True
+low-29-D021,29,D021,flexible,hold,C06,3,8,6,3,5,7,6,0,Hold 2,2,0,16,16,True
+low-29-D032,29,D032,flexible,reciprocal,C01,3,15,15,4,9,9,15,1,Release,0,0,29,29,True
+low-29-D023,29,D023,flexible,reciprocal,C02,4,9,9,5,8,8,9,1,Release,0,0,17,17,True
+low-29-D031,29,D031,flexible,fee_aware,C04,4,15,18,5,11,13,18,1,Hold 2,2,0,39,39,True
+low-29-D005,29,D005,flexible,hold,C03,5,14,9,7,10,12,9,2,Hold 2,2,0,20,20,True
+low-29-D033,29,D033,flexible,hold,C06,5,10,12,7,NA,10,9,2,NA,0,0,16,16,False
+low-29-D037,29,D037,flexible,release,C02,7,14,18,8,14,14,18,1,Release,0,0,35,35,True
+low-30-D016,30,D016,flexible,release,C01,1,11,12,1,5,5,12,0,Release,0,0,24,24,True
+low-30-D040,30,D040,flexible,release,C02,1,6,15,1,6,6,15,0,Release,0,0,30,30,True
+low-30-D015,30,D015,urgent,hold,C03,2,6,12,2,6,6,12,0,Release,0,0,36,36,True
+low-30-D025,30,D025,urgent,fee_aware,C04,2,6,9,2,5,6,9,0,Hold 1,1,0,28,28,True
+low-30-D030,30,D030,flexible,fee_aware,C05,2,11,9,2,5,7,9,0,Hold 2,2,0,22,22,True
+low-30-D001,30,D001,flexible,fee_aware,C06,3,13,18,3,9,11,18,0,Hold 2,2,0,40,40,True
+low-30-D033,30,D033,flexible,hold,C01,3,10,6,5,7,9,6,2,Hold 2,2,0,14,14,True
+low-30-D013,30,D013,urgent,reciprocal,C02,4,9,12,6,NA,9,9,2,NA,0,0,21,21,False
+low-30-D014,30,D014,urgent,release,C03,4,16,18,6,12,12,18,2,Release,0,0,48,48,True
+low-30-D024,30,D024,flexible,hold,C04,4,10,9,6,9,10,9,2,Hold 1,1,0,18,18,True
+low-30-D022,30,D022,urgent,release,C05,5,9,12,7,NA,9,6,2,NA,0,0,12,12,False
+low-30-D012,30,D012,flexible,fee_aware,C01,7,12,9,9,12,12,9,2,Release,0,0,16,16,True
+low-31-D008,31,D008,urgent,reciprocal,C01,0,12,18,0,6,6,18,0,Release,0,0,54,54,True
+low-31-D019,31,D019,flexible,fee_aware,C02,0,8,18,0,6,8,18,0,Hold 2,2,0,40,40,True
+low-31-D026,31,D026,flexible,release,C03,1,13,15,1,6,6,15,0,Release,0,0,30,30,True
+low-31-D002,31,D002,urgent,release,C04,4,9,9,4,7,7,9,0,Release,0,0,27,27,True
+low-31-D015,31,D015,urgent,hold,C05,4,10,6,4,6,8,6,0,Hold 2,2,0,20,20,True
+low-31-D022,31,D022,urgent,release,C06,4,11,6,4,6,6,6,0,Release,0,0,18,18,True
+low-31-D033,31,D033,flexible,hold,C01,4,9,12,6,NA,9,9,2,NA,0,0,16,16,False
+low-31-D016,31,D016,flexible,release,C03,5,15,15,6,11,11,15,1,Release,0,0,29,29,True
+low-31-D018,31,D018,flexible,release,C06,5,15,18,6,12,12,18,1,Release,0,0,35,35,True
+low-31-D037,31,D037,flexible,release,C04,5,16,15,7,12,12,15,2,Release,0,0,28,28,True
+low-31-D030,31,D030,flexible,fee_aware,C02,6,14,6,8,10,12,6,2,Hold 2,2,0,14,14,True
+low-31-D005,31,D005,flexible,hold,C05,8,16,18,8,14,16,18,0,Hold 2,2,0,40,40,True
+low-32-D006,32,D006,flexible,reciprocal,C01,0,8,9,0,3,4,9,0,Hold 1,1,0,20,20,True
+low-32-D007,32,D007,urgent,reciprocal,C02,0,7,9,0,3,3,9,0,Release,0,0,27,27,True
+low-32-D018,32,D018,flexible,release,C03,0,4,6,0,2,2,6,0,Release,0,0,12,12,True
+low-32-D023,32,D023,flexible,reciprocal,C04,0,5,9,0,3,3,9,0,Release,0,0,18,18,True
+low-32-D005,32,D005,flexible,hold,C05,1,4,9,1,4,4,9,0,Release,0,0,18,18,True
+low-32-D027,32,D027,flexible,fee_aware,C02,3,11,15,3,8,10,15,0,Hold 2,2,0,34,34,True
+low-32-D032,32,D032,flexible,reciprocal,C03,3,9,12,3,7,7,12,0,Release,0,0,24,24,True
+low-32-D008,32,D008,urgent,reciprocal,C01,4,9,9,4,7,7,9,0,Release,0,0,27,27,True
+low-32-D017,32,D017,flexible,fee_aware,C04,4,14,12,4,8,10,12,0,Hold 2,2,0,28,28,True
+low-32-D031,32,D031,flexible,fee_aware,C05,6,10,12,6,10,10,12,0,Release,0,0,24,24,True
+low-32-D026,32,D026,flexible,release,C01,7,10,6,7,9,9,6,0,Release,0,0,12,12,True
+low-32-D034,32,D034,flexible,reciprocal,C03,7,16,9,7,10,10,9,0,Release,0,0,18,18,True
+low-33-D002,33,D002,urgent,release,C01,0,7,12,0,4,4,12,0,Release,0,0,36,36,True
+low-33-D014,33,D014,urgent,release,C02,0,9,15,0,5,5,15,0,Release,0,0,45,45,True
+low-33-D015,33,D015,urgent,hold,C03,0,9,9,0,3,5,9,0,Hold 2,2,0,29,29,True
+low-33-D019,33,D019,flexible,fee_aware,C04,1,11,15,1,6,8,15,0,Hold 2,2,0,34,34,True
+low-33-D022,33,D022,urgent,release,C05,1,7,9,1,4,4,9,0,Release,0,0,27,27,True
+low-33-D023,33,D023,flexible,reciprocal,C06,1,7,6,1,3,3,6,0,Release,0,0,12,12,True
+low-33-D007,33,D007,urgent,reciprocal,C06,2,7,12,3,7,7,12,1,Release,0,0,33,33,True
+low-33-D024,33,D024,flexible,hold,C01,2,10,6,4,6,8,6,2,Hold 2,2,0,14,14,True
+low-33-D005,33,D005,flexible,hold,C05,3,13,15,4,9,11,15,1,Hold 2,2,0,33,33,True
+low-33-D032,33,D032,flexible,reciprocal,C02,4,15,12,5,9,9,12,1,Release,0,0,23,23,True
+low-33-D033,33,D033,flexible,hold,C03,4,10,18,5,NA,10,15,1,NA,0,0,29,29,False
+low-33-D006,33,D006,flexible,reciprocal,C06,5,15,9,7,10,10,9,2,Release,0,0,16,16,True
+low-34-D001,34,D001,flexible,fee_aware,C01,0,7,9,0,3,5,9,0,Hold 2,2,0,22,22,True
+low-34-D016,34,D016,flexible,release,C02,0,10,15,0,5,5,15,0,Release,0,0,30,30,True
+low-34-D025,34,D025,urgent,fee_aware,C03,0,3,9,0,3,3,9,0,Release,0,0,27,27,True
+low-34-D036,34,D036,flexible,hold,C04,0,4,12,0,4,4,12,0,Release,0,0,24,24,True
+low-34-D013,34,D013,urgent,reciprocal,C05,1,12,15,1,6,7,15,0,Hold 1,1,0,46,46,True
+low-34-D038,34,D038,flexible,hold,C06,1,7,9,1,4,6,9,0,Hold 2,2,0,22,22,True
+low-34-D035,34,D035,urgent,fee_aware,C03,3,15,15,3,8,10,15,0,Hold 2,2,0,47,47,True
+low-34-D040,34,D040,flexible,release,C04,3,13,15,4,9,9,15,1,Release,0,0,29,29,True
+low-34-D017,34,D017,flexible,fee_aware,C01,7,16,18,7,13,15,18,0,Hold 2,2,0,40,40,True
+low-34-D007,34,D007,urgent,reciprocal,C02,8,16,18,8,14,14,18,0,Release,0,0,54,54,True
+low-34-D011,34,D011,urgent,release,C05,8,16,15,8,13,13,15,0,Release,0,0,45,45,True
+low-34-D012,34,D012,flexible,fee_aware,C06,8,15,18,8,14,15,18,0,Hold 1,1,0,38,38,True
+low-35-D007,35,D007,urgent,reciprocal,C01,0,6,9,0,3,3,9,0,Release,0,0,27,27,True
+low-35-D020,35,D020,flexible,release,C02,0,5,9,0,3,3,9,0,Release,0,0,18,18,True
+low-35-D016,35,D016,flexible,release,C03,1,10,12,1,5,5,12,0,Release,0,0,24,24,True
+low-35-D036,35,D036,flexible,hold,C04,1,10,15,1,6,8,15,0,Hold 2,2,0,34,34,True
+low-35-D030,35,D030,flexible,fee_aware,C05,2,10,18,2,8,10,18,0,Hold 2,2,0,40,40,True
+low-35-D017,35,D017,flexible,fee_aware,C01,3,10,15,3,8,10,15,0,Hold 2,2,0,34,34,True
+low-35-D035,35,D035,urgent,fee_aware,C02,3,12,15,3,8,10,15,0,Hold 2,2,0,47,47,True
+low-35-D024,35,D024,flexible,hold,C06,4,7,9,4,7,7,9,0,Release,0,0,18,18,True
+low-35-D009,35,D009,urgent,hold,C03,5,15,18,5,11,13,18,0,Hold 2,2,0,56,56,True
+low-35-D034,35,D034,flexible,reciprocal,C06,6,15,18,7,13,13,18,1,Release,0,0,35,35,True
+low-35-D011,35,D011,urgent,release,C04,7,16,12,8,12,12,12,1,Release,0,0,33,33,True
+low-35-D022,35,D022,urgent,release,C01,7,16,15,10,15,15,15,3,Release,0,0,36,36,True
+low-36-D007,36,D007,urgent,reciprocal,C01,0,11,15,0,5,5,15,0,Release,0,0,45,45,True
+low-36-D023,36,D023,flexible,reciprocal,C02,1,10,18,1,7,7,18,0,Release,0,0,36,36,True
+low-36-D017,36,D017,flexible,fee_aware,C03,2,10,15,2,7,9,15,0,Hold 2,2,0,34,34,True
+low-36-D013,36,D013,urgent,reciprocal,C04,3,13,15,3,8,8,15,0,Release,0,0,45,45,True
+low-36-D034,36,D034,flexible,reciprocal,C05,3,8,6,3,5,5,6,0,Release,0,0,12,12,True
+low-36-D012,36,D012,flexible,fee_aware,C06,4,15,15,4,9,11,15,0,Hold 2,2,0,34,34,True
+low-36-D014,36,D014,urgent,release,C01,4,8,6,5,7,7,6,1,Release,0,0,15,15,True
+low-36-D019,36,D019,flexible,fee_aware,C05,4,9,9,5,8,9,9,1,Hold 1,1,0,19,19,True
+low-36-D040,36,D040,flexible,release,C01,4,12,15,7,12,12,15,3,Release,0,0,27,27,True
+low-36-D033,36,D033,flexible,hold,C02,7,10,9,7,10,10,9,0,Release,0,0,18,18,True
+low-36-D005,36,D005,flexible,hold,C04,8,16,12,8,12,14,12,0,Hold 2,2,0,28,28,True
+low-36-D022,36,D022,urgent,release,C03,8,15,12,9,13,13,12,1,Release,0,0,33,33,True
+low-37-D012,37,D012,flexible,fee_aware,C01,0,9,6,0,2,4,6,0,Hold 2,2,0,16,16,True
+low-37-D020,37,D020,flexible,release,C02,1,12,15,1,6,6,15,0,Release,0,0,30,30,True
+low-37-D034,37,D034,flexible,reciprocal,C03,1,13,15,1,6,6,15,0,Release,0,0,30,30,True
+low-37-D008,37,D008,urgent,reciprocal,C04,2,8,6,2,4,4,6,0,Release,0,0,18,18,True
+low-37-D025,37,D025,urgent,fee_aware,C05,2,10,18,2,8,10,18,0,Hold 2,2,0,56,56,True
+low-37-D036,37,D036,flexible,hold,C06,2,12,9,2,5,7,9,0,Hold 2,2,0,22,22,True
+low-37-D007,37,D007,urgent,reciprocal,C01,3,15,15,4,9,9,15,1,Release,0,0,42,42,True
+low-37-D024,37,D024,flexible,hold,C04,3,9,12,4,8,9,12,1,Hold 1,1,0,25,25,True
+low-37-D035,37,D035,urgent,fee_aware,C02,3,13,18,6,12,13,18,3,Hold 1,1,0,46,46,True
+low-37-D022,37,D022,urgent,release,C03,4,14,18,6,12,12,18,2,Release,0,0,48,48,True
+low-37-D017,37,D017,flexible,fee_aware,C06,5,15,15,7,12,14,15,2,Hold 2,2,0,32,32,True
+low-37-D033,37,D033,flexible,hold,C01,6,13,15,9,NA,13,12,3,NA,0,0,21,21,False
+low-38-D010,38,D010,flexible,reciprocal,C01,0,10,15,0,5,5,15,0,Release,0,0,30,30,True
+low-38-D016,38,D016,flexible,release,C02,0,5,9,0,3,3,9,0,Release,0,0,18,18,True
+low-38-D020,38,D020,flexible,release,C03,1,8,15,1,6,6,15,0,Release,0,0,30,30,True
+low-38-D011,38,D011,urgent,release,C04,2,14,15,2,7,7,15,0,Release,0,0,45,45,True
+low-38-D040,38,D040,flexible,release,C05,2,9,18,2,8,8,18,0,Release,0,0,36,36,True
+low-38-D009,38,D009,urgent,hold,C02,3,13,15,3,8,10,15,0,Hold 2,2,0,47,47,True
+low-38-D023,38,D023,flexible,reciprocal,C06,3,11,15,3,8,8,15,0,Release,0,0,30,30,True
+low-38-D033,38,D033,flexible,hold,C01,3,10,12,5,9,10,12,2,Hold 1,1,0,24,24,True
+low-38-D019,38,D019,flexible,fee_aware,C03,4,11,6,6,8,10,6,2,Hold 2,2,0,14,14,True
+low-38-D029,38,D029,flexible,hold,C04,4,14,18,7,13,14,18,3,Hold 1,1,0,35,35,True
+low-38-D002,38,D002,urgent,release,C05,5,16,18,8,14,14,18,3,Release,0,0,45,45,True
+low-38-D030,38,D030,flexible,fee_aware,C06,7,16,18,8,14,16,18,1,Hold 2,2,0,39,39,True
+low-39-D007,39,D007,urgent,reciprocal,C01,0,11,15,0,5,5,15,0,Release,0,0,45,45,True
+low-39-D016,39,D016,flexible,release,C02,1,5,6,1,3,3,6,0,Release,0,0,12,12,True
+low-39-D027,39,D027,flexible,fee_aware,C03,1,11,9,1,4,6,9,0,Hold 2,2,0,22,22,True
+low-39-D038,39,D038,flexible,hold,C04,1,7,9,1,4,6,9,0,Hold 2,2,0,22,22,True
+low-39-D040,39,D040,flexible,release,C05,1,12,12,1,5,5,12,0,Release,0,0,24,24,True
+low-39-D017,39,D017,flexible,fee_aware,C06,2,9,15,2,7,9,15,0,Hold 2,2,0,34,34,True
+low-39-D030,39,D030,flexible,fee_aware,C02,3,10,15,3,8,10,15,0,Hold 2,2,0,34,34,True
+low-39-D011,39,D011,urgent,release,C01,4,12,18,5,11,11,18,1,Release,0,0,51,51,True
+low-39-D031,39,D031,flexible,fee_aware,C05,4,15,18,5,11,13,18,1,Hold 2,2,0,39,39,True
+low-39-D025,39,D025,urgent,fee_aware,C03,6,16,15,6,11,13,15,0,Hold 2,2,0,47,47,True
+low-39-D015,39,D015,urgent,hold,C04,7,16,9,7,10,12,9,0,Hold 2,2,0,29,29,True
+low-39-D022,39,D022,urgent,release,C06,7,10,6,9,NA,10,3,2,NA,0,0,3,3,False
+low-40-D005,40,D005,flexible,hold,C01,0,10,18,0,6,8,18,0,Hold 2,2,0,40,40,True
+low-40-D015,40,D015,urgent,hold,C02,0,8,12,0,4,6,12,0,Hold 2,2,0,38,38,True
+low-40-D010,40,D010,flexible,reciprocal,C03,2,14,18,2,8,8,18,0,Release,0,0,36,36,True
+low-40-D038,40,D038,flexible,hold,C04,2,8,15,2,7,8,15,0,Hold 1,1,0,32,32,True
+low-40-D019,40,D019,flexible,fee_aware,C05,3,8,12,3,7,8,12,0,Hold 1,1,0,26,26,True
+low-40-D020,40,D020,flexible,release,C06,3,11,12,3,7,7,12,0,Release,0,0,24,24,True
+low-40-D014,40,D014,urgent,release,C02,4,11,6,6,8,8,6,2,Release,0,0,12,12,True
+low-40-D017,40,D017,flexible,fee_aware,C06,4,8,6,7,NA,8,3,3,NA,0,0,3,3,False
+low-40-D025,40,D025,urgent,fee_aware,C01,4,13,18,8,NA,13,15,4,NA,0,0,33,33,False
+low-40-D026,40,D026,flexible,release,C02,4,10,18,8,NA,10,6,4,NA,0,0,8,8,False
+low-40-D029,40,D029,flexible,hold,C03,4,11,12,8,NA,11,9,4,NA,0,0,14,14,False
+low-40-D036,40,D036,flexible,hold,C04,7,16,9,8,11,13,9,1,Hold 2,2,0,21,21,True
+low-41-D013,41,D013,urgent,reciprocal,C01,1,5,6,1,3,3,6,0,Release,0,0,18,18,True
+low-41-D018,41,D018,flexible,release,C02,1,7,9,1,4,4,9,0,Release,0,0,18,18,True
+low-41-D029,41,D029,flexible,hold,C03,1,9,15,1,6,8,15,0,Hold 2,2,0,34,34,True
+low-41-D009,41,D009,urgent,hold,C04,2,10,15,2,7,9,15,0,Hold 2,2,0,47,47,True
+low-41-D040,41,D040,flexible,release,C05,2,6,6,2,4,4,6,0,Release,0,0,12,12,True
+low-41-D012,41,D012,flexible,fee_aware,C01,3,7,9,3,6,7,9,0,Hold 1,1,0,20,20,True
+low-41-D037,41,D037,flexible,release,C06,3,8,15,3,8,8,15,0,Release,0,0,30,30,True
+low-41-D038,41,D038,flexible,hold,C02,3,14,12,4,8,10,12,1,Hold 2,2,0,27,27,True
+low-41-D006,41,D006,flexible,reciprocal,C05,5,11,12,5,9,9,12,0,Release,0,0,24,24,True
+low-41-D028,41,D028,flexible,fee_aware,C01,5,16,15,7,12,14,15,2,Hold 2,2,0,32,32,True
+low-41-D010,41,D010,flexible,reciprocal,C03,7,14,15,8,13,13,15,1,Release,0,0,29,29,True
+low-41-D035,41,D035,urgent,fee_aware,C06,8,14,9,8,11,13,9,0,Hold 2,2,0,29,29,True
+low-42-D004,42,D004,flexible,reciprocal,C01,0,5,6,0,2,2,6,0,Release,0,0,12,12,True
+low-42-D011,42,D011,urgent,release,C02,1,7,18,1,7,7,18,0,Release,0,0,54,54,True
+low-42-D027,42,D027,flexible,fee_aware,C03,1,9,9,1,4,6,9,0,Hold 2,2,0,22,22,True
+low-42-D029,42,D029,flexible,hold,C01,2,9,12,2,6,8,12,0,Hold 2,2,0,28,28,True
+low-42-D034,42,D034,flexible,reciprocal,C04,2,11,18,2,8,8,18,0,Release,0,0,36,36,True
+low-42-D037,42,D037,flexible,release,C05,3,6,6,3,5,5,6,0,Release,0,0,12,12,True
+low-42-D026,42,D026,flexible,release,C06,4,12,9,4,7,7,9,0,Release,0,0,18,18,True
+low-42-D016,42,D016,flexible,release,C05,5,11,9,5,8,8,9,0,Release,0,0,18,18,True
+low-42-D021,42,D021,flexible,hold,C03,5,13,9,6,9,11,9,1,Hold 2,2,0,21,21,True
+low-42-D024,42,D024,flexible,hold,C02,5,14,18,7,13,14,18,2,Hold 1,1,0,36,36,True
+low-42-D010,42,D010,flexible,reciprocal,C06,6,16,15,7,12,12,15,1,Release,0,0,29,29,True
+low-42-D019,42,D019,flexible,fee_aware,C01,7,13,6,8,10,12,6,1,Hold 2,2,0,15,15,True
+low-43-D003,43,D003,flexible,reciprocal,C01,0,10,18,0,6,6,18,0,Release,0,0,36,36,True
+low-43-D024,43,D024,flexible,hold,C02,2,11,15,2,7,9,15,0,Hold 2,2,0,34,34,True
+low-43-D001,43,D001,flexible,fee_aware,C03,3,7,9,3,6,7,9,0,Hold 1,1,0,20,20,True
+low-43-D017,43,D017,flexible,fee_aware,C04,3,10,12,3,7,9,12,0,Hold 2,2,0,28,28,True
+low-43-D019,43,D019,flexible,fee_aware,C05,3,7,12,3,7,7,12,0,Release,0,0,24,24,True
+low-43-D029,43,D029,flexible,hold,C06,3,7,12,3,7,7,12,0,Release,0,0,24,24,True
+low-43-D005,43,D005,flexible,hold,C01,4,13,18,6,12,13,18,2,Hold 1,1,0,36,36,True
+low-43-D012,43,D012,flexible,fee_aware,C03,4,13,6,7,9,11,6,3,Hold 2,2,0,13,13,True
+low-43-D022,43,D022,urgent,release,C05,4,15,15,7,12,12,15,3,Release,0,0,36,36,True
+low-43-D037,43,D037,flexible,release,C06,4,10,15,7,NA,10,9,3,NA,0,0,15,15,False
+low-43-D021,43,D021,flexible,hold,C02,6,11,12,9,NA,11,6,3,NA,0,0,9,9,False
+low-43-D035,43,D035,urgent,fee_aware,C04,6,16,18,9,15,16,18,3,Hold 1,1,0,46,46,True
+low-44-D035,44,D035,urgent,fee_aware,C01,0,12,18,0,6,8,18,0,Hold 2,2,0,56,56,True
+low-44-D021,44,D021,flexible,hold,C02,2,10,15,2,7,9,15,0,Hold 2,2,0,34,34,True
+low-44-D025,44,D025,urgent,fee_aware,C03,2,9,6,2,4,6,6,0,Hold 2,2,0,20,20,True
+low-44-D033,44,D033,flexible,hold,C04,2,8,15,2,7,8,15,0,Hold 1,1,0,32,32,True
+low-44-D020,44,D020,flexible,release,C05,3,10,9,3,6,6,9,0,Release,0,0,18,18,True
+low-44-D022,44,D022,urgent,release,C06,3,12,6,3,5,5,6,0,Release,0,0,18,18,True
+low-44-D013,44,D013,urgent,reciprocal,C06,4,12,6,5,7,7,6,1,Release,0,0,15,15,True
+low-44-D017,44,D017,flexible,fee_aware,C03,4,7,6,6,NA,7,3,2,NA,0,0,4,4,False
+low-44-D028,44,D028,flexible,fee_aware,C05,4,13,12,6,10,12,12,2,Hold 2,2,0,26,26,True
+low-44-D012,44,D012,flexible,fee_aware,C03,5,15,18,7,13,15,18,2,Hold 2,2,0,38,38,True
+low-44-D006,44,D006,flexible,reciprocal,C06,6,16,12,7,11,11,12,1,Release,0,0,23,23,True
+low-44-D014,44,D014,urgent,release,C01,8,12,12,8,12,12,12,0,Release,0,0,36,36,True
+low-45-D009,45,D009,urgent,hold,C01,0,9,18,0,6,8,18,0,Hold 2,2,0,56,56,True
+low-45-D028,45,D028,flexible,fee_aware,C02,0,4,9,0,3,4,9,0,Hold 1,1,0,20,20,True
+low-45-D004,45,D004,flexible,reciprocal,C03,1,11,15,1,6,6,15,0,Release,0,0,30,30,True
+low-45-D005,45,D005,flexible,hold,C04,1,9,18,1,7,9,18,0,Hold 2,2,0,40,40,True
+low-45-D038,45,D038,flexible,hold,C05,1,13,18,1,7,9,18,0,Hold 2,2,0,40,40,True
+low-45-D002,45,D002,urgent,release,C06,2,6,9,2,5,5,9,0,Release,0,0,27,27,True
+low-45-D008,45,D008,urgent,reciprocal,C02,2,11,15,4,9,9,15,2,Release,0,0,39,39,True
+low-45-D019,45,D019,flexible,fee_aware,NA,2,4,6,NA,NA,NA,0,2,NA,0,0,-2,-2,False
+low-45-D020,45,D020,flexible,release,C06,2,9,12,5,9,9,12,3,Release,0,0,21,21,True
+low-45-D039,45,D039,urgent,hold,C03,3,11,9,6,9,11,9,3,Hold 2,2,0,20,20,True
+low-45-D024,45,D024,flexible,hold,C01,5,10,9,8,NA,10,6,3,NA,0,0,9,9,False
+low-45-D003,45,D003,flexible,reciprocal,C02,6,12,9,9,12,12,9,3,Release,0,0,15,15,True
+low-46-D039,46,D039,urgent,hold,C01,1,7,12,1,5,7,12,0,Hold 2,2,0,38,38,True
+low-46-D022,46,D022,urgent,release,C02,2,4,6,2,4,4,6,0,Release,0,0,18,18,True
+low-46-D036,46,D036,flexible,hold,C03,2,5,9,2,5,5,9,0,Release,0,0,18,18,True
+low-46-D011,46,D011,urgent,release,C04,3,16,18,3,9,9,18,0,Release,0,0,54,54,True
+low-46-D012,46,D012,flexible,fee_aware,C05,3,9,18,3,9,9,18,0,Release,0,0,36,36,True
+low-46-D015,46,D015,urgent,hold,C02,4,10,9,4,7,9,9,0,Hold 2,2,0,29,29,True
+low-46-D023,46,D023,flexible,reciprocal,C06,4,16,18,4,10,10,18,0,Release,0,0,36,36,True
+low-46-D008,46,D008,urgent,reciprocal,C03,5,14,9,5,8,8,9,0,Release,0,0,27,27,True
+low-46-D033,46,D033,flexible,hold,C01,5,14,15,7,12,14,15,2,Hold 2,2,0,32,32,True
+low-46-D030,46,D030,flexible,fee_aware,C03,6,13,6,8,10,12,6,2,Hold 2,2,0,14,14,True
+low-46-D032,46,D032,flexible,reciprocal,C02,8,16,18,9,15,15,18,1,Release,0,0,35,35,True
+low-46-D038,46,D038,flexible,hold,C04,8,11,6,9,11,11,6,1,Release,0,0,11,11,True
+low-47-D005,47,D005,flexible,hold,C01,1,10,12,1,5,7,12,0,Hold 2,2,0,28,28,True
+low-47-D019,47,D019,flexible,fee_aware,C02,1,8,15,1,6,8,15,0,Hold 2,2,0,34,34,True
+low-47-D028,47,D028,flexible,fee_aware,C03,1,8,9,1,4,6,9,0,Hold 2,2,0,22,22,True
+low-47-D032,47,D032,flexible,reciprocal,C04,1,9,18,1,7,7,18,0,Release,0,0,36,36,True
+low-47-D004,47,D004,flexible,reciprocal,C05,2,11,18,2,8,8,18,0,Release,0,0,36,36,True
+low-47-D006,47,D006,flexible,reciprocal,C06,2,8,6,2,4,4,6,0,Release,0,0,12,12,True
+low-47-D033,47,D033,flexible,hold,C06,3,14,18,4,10,12,18,1,Hold 2,2,0,39,39,True
+low-47-D036,47,D036,flexible,hold,C03,4,13,18,6,12,13,18,2,Hold 1,1,0,36,36,True
+low-47-D011,47,D011,urgent,release,C01,5,14,9,7,10,10,9,2,Release,0,0,21,21,True
+low-47-D001,47,D001,flexible,fee_aware,C04,6,12,18,7,NA,12,15,1,NA,0,0,29,29,False
+low-47-D024,47,D024,flexible,hold,C02,7,16,9,8,11,13,9,1,Hold 2,2,0,21,21,True
+low-47-D022,47,D022,urgent,release,C05,8,12,6,8,10,10,6,0,Release,0,0,18,18,True
+low-48-D021,48,D021,flexible,hold,C01,0,4,12,0,4,4,12,0,Release,0,0,24,24,True
+low-48-D025,48,D025,urgent,fee_aware,C02,1,8,12,1,5,7,12,0,Hold 2,2,0,38,38,True
+low-48-D026,48,D026,flexible,release,C03,1,7,9,1,4,4,9,0,Release,0,0,18,18,True
+low-48-D019,48,D019,flexible,fee_aware,C04,2,8,18,2,8,8,18,0,Release,0,0,36,36,True
+low-48-D033,48,D033,flexible,hold,C05,2,11,9,2,5,7,9,0,Hold 2,2,0,22,22,True
+low-48-D034,48,D034,flexible,reciprocal,C06,2,8,15,2,7,7,15,0,Release,0,0,30,30,True
+low-48-D020,48,D020,flexible,release,C01,3,11,15,4,9,9,15,1,Release,0,0,29,29,True
+low-48-D017,48,D017,flexible,fee_aware,C03,4,12,9,4,7,9,9,0,Hold 2,2,0,22,22,True
+low-48-D028,48,D028,flexible,fee_aware,C02,4,13,9,7,10,12,9,3,Hold 2,2,0,19,19,True
+low-48-D040,48,D040,flexible,release,C05,4,10,18,7,NA,10,9,3,NA,0,0,15,15,False
+low-48-D022,48,D022,urgent,release,C06,6,16,12,7,11,11,12,1,Release,0,0,33,33,True
+low-48-D024,48,D024,flexible,hold,C04,7,14,12,8,12,14,12,1,Hold 2,2,0,27,27,True
+low-49-D037,49,D037,flexible,release,C01,0,7,15,0,5,5,15,0,Release,0,0,30,30,True
+low-49-D007,49,D007,urgent,reciprocal,C02,1,5,12,1,5,5,12,0,Release,0,0,36,36,True
+low-49-D008,49,D008,urgent,reciprocal,C03,1,9,6,1,3,3,6,0,Release,0,0,18,18,True
+low-49-D018,49,D018,flexible,release,C03,3,13,15,3,8,8,15,0,Release,0,0,30,30,True
+low-49-D038,49,D038,flexible,hold,C04,3,9,18,3,9,9,18,0,Release,0,0,36,36,True
+low-49-D025,49,D025,urgent,fee_aware,C05,4,8,9,4,7,8,9,0,Hold 1,1,0,28,28,True
+low-49-D006,49,D006,flexible,reciprocal,C01,5,12,6,5,7,7,6,0,Release,0,0,12,12,True
+low-49-D034,49,D034,flexible,reciprocal,C02,5,15,18,5,11,11,18,0,Release,0,0,36,36,True
+low-49-D027,49,D027,flexible,fee_aware,C06,6,16,18,6,12,14,18,0,Hold 2,2,0,40,40,True
+low-49-D015,49,D015,urgent,hold,C01,7,15,12,7,11,13,12,0,Hold 2,2,0,38,38,True
+low-49-D026,49,D026,flexible,release,C03,8,14,6,8,10,10,6,0,Release,0,0,12,12,True
+low-49-D039,49,D039,urgent,hold,C05,8,16,18,8,14,16,18,0,Hold 2,2,0,56,56,True
+low-50-D006,50,D006,flexible,reciprocal,C01,0,7,6,0,2,2,6,0,Release,0,0,12,12,True
+low-50-D027,50,D027,flexible,fee_aware,C02,0,12,15,0,5,7,15,0,Hold 2,2,0,34,34,True
+low-50-D016,50,D016,flexible,release,C03,1,9,18,1,7,7,18,0,Release,0,0,36,36,True
+low-50-D003,50,D003,flexible,reciprocal,C01,2,12,15,2,7,8,15,0,Hold 1,1,0,32,32,True
+low-50-D004,50,D004,flexible,reciprocal,C04,3,9,9,3,6,6,9,0,Release,0,0,18,18,True
+low-50-D008,50,D008,urgent,reciprocal,C05,3,9,6,3,5,5,6,0,Release,0,0,18,18,True
+low-50-D030,50,D030,flexible,fee_aware,C06,3,9,6,3,5,7,6,0,Hold 2,2,0,16,16,True
+low-50-D033,50,D033,flexible,hold,C05,3,9,18,5,NA,9,12,2,NA,0,0,22,22,False
+low-50-D009,50,D009,urgent,hold,C04,4,9,15,6,NA,9,9,2,NA,0,0,21,21,False
+low-50-D019,50,D019,flexible,fee_aware,C02,5,13,15,7,12,13,15,2,Hold 1,1,0,30,30,True
+low-50-D022,50,D022,urgent,release,C03,6,13,9,7,10,10,9,1,Release,0,0,24,24,True
+low-50-D036,50,D036,flexible,hold,C06,6,12,6,7,9,11,6,1,Hold 2,2,0,15,15,True
+low-51-D029,51,D029,flexible,hold,C01,0,12,18,0,6,8,18,0,Hold 2,2,0,40,40,True
+low-51-D039,51,D039,urgent,hold,C02,0,4,9,0,3,4,9,0,Hold 1,1,0,28,28,True
+low-51-D008,51,D008,urgent,reciprocal,C03,1,11,9,1,4,4,9,0,Release,0,0,27,27,True
+low-51-D003,51,D003,flexible,reciprocal,C04,2,9,6,2,4,4,6,0,Release,0,0,12,12,True
+low-51-D018,51,D018,flexible,release,C05,3,6,9,3,6,6,9,0,Release,0,0,18,18,True
+low-51-D019,51,D019,flexible,fee_aware,C06,3,13,9,3,6,8,9,0,Hold 2,2,0,22,22,True
+low-51-D025,51,D025,urgent,fee_aware,C02,3,13,12,4,8,10,12,1,Hold 2,2,0,35,35,True
+low-51-D034,51,D034,flexible,reciprocal,C03,4,12,6,4,6,6,6,0,Release,0,0,12,12,True
+low-51-D017,51,D017,flexible,fee_aware,C03,6,14,9,6,9,11,9,0,Hold 2,2,0,22,22,True
+low-51-D035,51,D035,urgent,fee_aware,C04,7,15,6,7,9,11,6,0,Hold 2,2,0,20,20,True
+low-51-D004,51,D004,flexible,reciprocal,C01,8,11,9,8,11,11,9,0,Release,0,0,18,18,True
+low-51-D036,51,D036,flexible,hold,C05,8,16,9,8,11,13,9,0,Hold 2,2,0,22,22,True
+low-52-D001,52,D001,flexible,fee_aware,C01,0,2,6,0,2,2,6,0,Release,0,0,12,12,True
+low-52-D033,52,D033,flexible,hold,C02,0,9,12,0,4,6,12,0,Hold 2,2,0,28,28,True
+low-52-D014,52,D014,urgent,release,C03,1,11,12,1,5,5,12,0,Release,0,0,36,36,True
+low-52-D038,52,D038,flexible,hold,C04,1,10,15,1,6,8,15,0,Hold 2,2,0,34,34,True
+low-52-D018,52,D018,flexible,release,C01,2,12,15,2,7,7,15,0,Release,0,0,30,30,True
+low-52-D024,52,D024,flexible,hold,C05,2,10,18,2,8,10,18,0,Hold 2,2,0,40,40,True
+low-52-D025,52,D025,urgent,fee_aware,C06,3,13,12,3,7,9,12,0,Hold 2,2,0,38,38,True
+low-52-D009,52,D009,urgent,hold,C03,4,16,15,5,10,12,15,1,Hold 2,2,0,44,44,True
+low-52-D026,52,D026,flexible,release,C02,4,10,12,6,10,10,12,2,Release,0,0,22,22,True
+low-52-D004,52,D004,flexible,reciprocal,C01,6,15,12,7,11,11,12,1,Release,0,0,23,23,True
+low-52-D020,52,D020,flexible,release,C04,7,16,9,8,11,11,9,1,Release,0,0,17,17,True
+low-52-D008,52,D008,urgent,reciprocal,C06,8,15,12,9,13,13,12,1,Release,0,0,33,33,True
+low-53-D002,53,D002,urgent,release,C01,0,4,9,0,3,3,9,0,Release,0,0,27,27,True
+low-53-D006,53,D006,flexible,reciprocal,C02,1,11,15,1,6,6,15,0,Release,0,0,30,30,True
+low-53-D025,53,D025,urgent,fee_aware,C03,1,8,15,1,6,8,15,0,Hold 2,2,0,47,47,True
+low-53-D040,53,D040,flexible,release,C04,1,5,6,1,3,3,6,0,Release,0,0,12,12,True
+low-53-D013,53,D013,urgent,reciprocal,C01,3,11,18,3,9,9,18,0,Release,0,0,54,54,True
+low-53-D014,53,D014,urgent,release,C04,3,12,15,3,8,8,15,0,Release,0,0,45,45,True
+low-53-D012,53,D012,flexible,fee_aware,C05,4,12,9,4,7,9,9,0,Hold 2,2,0,22,22,True
+low-53-D027,53,D027,flexible,fee_aware,C06,4,16,18,4,10,12,18,0,Hold 2,2,0,40,40,True
+low-53-D032,53,D032,flexible,reciprocal,C02,4,11,18,6,NA,11,15,2,NA,0,0,28,28,False
+low-53-D004,53,D004,flexible,reciprocal,C03,6,16,15,8,13,13,15,2,Release,0,0,28,28,True
+low-53-D024,53,D024,flexible,hold,C04,8,16,18,8,14,16,18,0,Hold 2,2,0,40,40,True
+low-53-D037,53,D037,flexible,release,C01,8,14,12,9,13,13,12,1,Release,0,0,23,23,True
+low-54-D010,54,D010,flexible,reciprocal,C01,0,13,18,0,6,6,18,0,Release,0,0,36,36,True
+low-54-D022,54,D022,urgent,release,C02,0,10,9,0,3,3,9,0,Release,0,0,27,27,True
+low-54-D032,54,D032,flexible,reciprocal,C03,1,10,12,1,5,6,12,0,Hold 1,1,0,26,26,True
+low-54-D026,54,D026,flexible,release,C02,3,7,6,3,5,5,6,0,Release,0,0,12,12,True
+low-54-D039,54,D039,urgent,hold,C04,3,8,6,3,5,7,6,0,Hold 2,2,0,20,20,True
+low-54-D008,54,D008,urgent,reciprocal,C05,4,11,12,4,8,8,12,0,Release,0,0,36,36,True
+low-54-D011,54,D011,urgent,release,C06,4,15,18,4,10,10,18,0,Release,0,0,54,54,True
+low-54-D038,54,D038,flexible,hold,C02,4,13,9,5,8,10,9,1,Hold 2,2,0,21,21,True
+low-54-D019,54,D019,flexible,fee_aware,C01,5,14,18,6,12,14,18,1,Hold 2,2,0,39,39,True
+low-54-D024,54,D024,flexible,hold,C03,5,13,9,6,9,11,9,1,Hold 2,2,0,21,21,True
+low-54-D028,54,D028,flexible,fee_aware,C04,5,15,18,7,13,15,18,2,Hold 2,2,0,38,38,True
+low-54-D040,54,D040,flexible,release,C05,6,14,6,8,10,10,6,2,Release,0,0,10,10,True
+low-55-D010,55,D010,flexible,reciprocal,C01,1,5,12,1,5,5,12,0,Release,0,0,24,24,True
+low-55-D016,55,D016,flexible,release,C02,1,5,6,1,3,3,6,0,Release,0,0,12,12,True
+low-55-D007,55,D007,urgent,reciprocal,C03,2,15,18,2,8,8,18,0,Release,0,0,54,54,True
+low-55-D021,55,D021,flexible,hold,C04,2,15,18,2,8,10,18,0,Hold 2,2,0,40,40,True
+low-55-D026,55,D026,flexible,release,C05,2,5,9,2,5,5,9,0,Release,0,0,18,18,True
+low-55-D035,55,D035,urgent,fee_aware,C06,2,14,18,2,8,10,18,0,Hold 2,2,0,56,56,True
+low-55-D003,55,D003,flexible,reciprocal,C02,3,14,15,3,8,8,15,0,Release,0,0,30,30,True
+low-55-D030,55,D030,flexible,fee_aware,C01,3,11,12,5,9,11,12,2,Hold 2,2,0,26,26,True
+low-55-D014,55,D014,urgent,release,C05,4,14,18,5,11,11,18,1,Release,0,0,51,51,True
+low-55-D034,55,D034,flexible,reciprocal,C02,5,16,18,8,14,14,18,3,Release,0,0,33,33,True
+low-55-D040,55,D040,flexible,release,C03,7,15,18,8,14,14,18,1,Release,0,0,35,35,True
+low-55-D033,55,D033,flexible,hold,C04,8,16,12,10,14,16,12,2,Hold 2,2,0,26,26,True
+low-56-D004,56,D004,flexible,reciprocal,C01,1,7,18,1,7,7,18,0,Release,0,0,36,36,True
+low-56-D029,56,D029,flexible,hold,C02,1,9,15,1,6,8,15,0,Hold 2,2,0,34,34,True
+low-56-D032,56,D032,flexible,reciprocal,C03,2,11,15,2,7,7,15,0,Release,0,0,30,30,True
+low-56-D034,56,D034,flexible,reciprocal,C04,3,9,12,3,7,8,12,0,Hold 1,1,0,26,26,True
+low-56-D035,56,D035,urgent,fee_aware,C05,3,13,18,3,9,11,18,0,Hold 2,2,0,56,56,True
+low-56-D028,56,D028,flexible,fee_aware,C06,4,11,18,4,10,11,18,0,Hold 1,1,0,38,38,True
+low-56-D016,56,D016,flexible,release,C01,5,12,15,7,12,12,15,2,Release,0,0,28,28,True
+low-56-D027,56,D027,flexible,fee_aware,C03,5,12,12,7,11,12,12,2,Hold 1,1,0,24,24,True
+low-56-D008,56,D008,urgent,reciprocal,C02,6,10,6,8,10,10,6,2,Release,0,0,12,12,True
+low-56-D039,56,D039,urgent,hold,C04,6,14,9,8,11,13,9,2,Hold 2,2,0,23,23,True
+low-56-D019,56,D019,flexible,fee_aware,C02,7,16,12,10,14,16,12,3,Hold 2,2,0,25,25,True
+low-56-D036,56,D036,flexible,hold,C05,8,16,9,11,14,16,9,3,Hold 2,2,0,19,19,True
+low-57-D001,57,D001,flexible,fee_aware,C01,0,3,6,0,2,3,6,0,Hold 1,1,0,14,14,True
+low-57-D003,57,D003,flexible,reciprocal,C02,0,6,15,0,5,5,15,0,Release,0,0,30,30,True
+low-57-D016,57,D016,flexible,release,C03,0,9,18,0,6,6,18,0,Release,0,0,36,36,True
+low-57-D024,57,D024,flexible,hold,C04,0,4,12,0,4,4,12,0,Release,0,0,24,24,True
+low-57-D032,57,D032,flexible,reciprocal,C05,1,8,18,1,7,7,18,0,Release,0,0,36,36,True
+low-57-D005,57,D005,flexible,hold,C06,2,5,6,2,4,5,6,0,Hold 1,1,0,14,14,True
+low-57-D012,57,D012,flexible,fee_aware,C01,3,11,12,3,7,9,12,0,Hold 2,2,0,28,28,True
+low-57-D002,57,D002,urgent,release,C04,4,10,12,4,8,8,12,0,Release,0,0,36,36,True
+low-57-D030,57,D030,flexible,fee_aware,C02,4,9,6,5,7,9,6,1,Hold 2,2,0,15,15,True
+low-57-D020,57,D020,flexible,release,C06,5,11,18,5,11,11,18,0,Release,0,0,36,36,True
+low-57-D018,57,D018,flexible,release,C03,7,16,18,7,13,13,18,0,Release,0,0,36,36,True
+low-57-D025,57,D025,urgent,fee_aware,C05,7,11,6,7,9,11,6,0,Hold 2,2,0,20,20,True
+low-58-D006,58,D006,flexible,reciprocal,C01,0,9,6,0,2,2,6,0,Release,0,0,12,12,True
+low-58-D031,58,D031,flexible,fee_aware,C02,0,11,15,0,5,7,15,0,Hold 2,2,0,34,34,True
+low-58-D004,58,D004,flexible,reciprocal,C01,2,6,6,2,4,4,6,0,Release,0,0,12,12,True
+low-58-D013,58,D013,urgent,reciprocal,C03,3,12,15,3,8,8,15,0,Release,0,0,45,45,True
+low-58-D030,58,D030,flexible,fee_aware,C04,3,6,6,3,5,6,6,0,Hold 1,1,0,14,14,True
+low-58-D005,58,D005,flexible,hold,C01,4,11,9,4,7,9,9,0,Hold 2,2,0,22,22,True
+low-58-D038,58,D038,flexible,hold,C05,4,16,18,4,10,12,18,0,Hold 2,2,0,40,40,True
+low-58-D039,58,D039,urgent,hold,C06,4,13,15,4,9,11,15,0,Hold 2,2,0,47,47,True
+low-58-D001,58,D001,flexible,fee_aware,C04,6,14,15,6,11,13,15,0,Hold 2,2,0,34,34,True
+low-58-D016,58,D016,flexible,release,C02,6,10,9,7,10,10,9,1,Release,0,0,17,17,True
+low-58-D025,58,D025,urgent,fee_aware,C03,6,15,9,8,11,13,9,2,Hold 2,2,0,23,23,True
+low-58-D034,58,D034,flexible,reciprocal,C01,7,16,12,9,13,13,12,2,Release,0,0,22,22,True
+low-59-D003,59,D003,flexible,reciprocal,C01,0,7,9,0,3,3,9,0,Release,0,0,18,18,True
+low-59-D012,59,D012,flexible,fee_aware,C02,0,9,9,0,3,5,9,0,Hold 2,2,0,22,22,True
+low-59-D014,59,D014,urgent,release,C03,0,2,6,0,2,2,6,0,Release,0,0,18,18,True
+low-59-D037,59,D037,flexible,release,C04,0,4,6,0,2,2,6,0,Release,0,0,12,12,True
+low-59-D010,59,D010,flexible,reciprocal,C01,3,10,18,3,9,9,18,0,Release,0,0,36,36,True
+low-59-D013,59,D013,urgent,reciprocal,C03,3,15,15,3,8,8,15,0,Release,0,0,45,45,True
+low-59-D001,59,D001,flexible,fee_aware,C04,4,11,6,4,6,8,6,0,Hold 2,2,0,16,16,True
+low-59-D024,59,D024,flexible,hold,C02,5,14,6,5,7,9,6,0,Hold 2,2,0,16,16,True
+low-59-D033,59,D033,flexible,hold,C05,5,12,9,5,8,10,9,0,Hold 2,2,0,22,22,True
+low-59-D034,59,D034,flexible,reciprocal,C06,5,9,9,5,8,8,9,0,Release,0,0,18,18,True
+low-59-D023,59,D023,flexible,reciprocal,C03,8,15,12,8,12,12,12,0,Release,0,0,24,24,True
+low-59-D027,59,D027,flexible,fee_aware,C04,8,14,6,8,10,12,6,0,Hold 2,2,0,16,16,True
+low-60-D028,60,D028,flexible,fee_aware,C01,0,8,18,0,6,8,18,0,Hold 2,2,0,40,40,True
+low-60-D029,60,D029,flexible,hold,C02,0,5,15,0,5,5,15,0,Release,0,0,30,30,True
+low-60-D039,60,D039,urgent,hold,C03,0,11,18,0,6,8,18,0,Hold 2,2,0,56,56,True
+low-60-D006,60,D006,flexible,reciprocal,C04,1,8,18,1,7,7,18,0,Release,0,0,36,36,True
+low-60-D019,60,D019,flexible,fee_aware,C05,1,11,18,1,7,9,18,0,Hold 2,2,0,40,40,True
+low-60-D025,60,D025,urgent,fee_aware,C06,2,11,9,2,5,7,9,0,Hold 2,2,0,29,29,True
+low-60-D036,60,D036,flexible,hold,C02,2,13,12,5,9,11,12,3,Hold 2,2,0,25,25,True
+low-60-D038,60,D038,flexible,hold,NA,2,7,15,NA,NA,NA,0,5,NA,0,0,-5,-5,False
+low-60-D005,60,D005,flexible,hold,C04,3,14,15,7,12,14,15,4,Hold 2,2,0,30,30,True
+low-60-D010,60,D010,flexible,reciprocal,C06,3,10,12,7,NA,10,9,4,NA,0,0,14,14,False
+low-60-D007,60,D007,urgent,reciprocal,C01,7,11,6,8,10,10,6,1,Release,0,0,15,15,True
+low-60-D016,60,D016,flexible,release,C03,8,15,6,8,10,10,6,0,Release,0,0,12,12,True

@@ -1,0 +1,12 @@
+[
+  "Low demand: P1 changed average waiting from 0.521 to 0.380 slots, -0.141 (range -0.158 to -0.124; P1 better in 5/5 seeds); the share fully served moved from 0.932 to 0.950; average utility after penalties moved from 27.26 to 26.27.",
+  "Medium demand: P1 changed average waiting from 2.877 to 2.635 slots, -0.241 (range -0.253 to -0.224; P1 better in 5/5 seeds); the share fully served moved from 0.598 to 0.633; average utility after penalties moved from 16.97 to 17.26.",
+  "High demand: P1 changed average waiting from 4.257 to 4.102 slots, -0.155 (range -0.174 to -0.133; P1 better in 5/5 seeds); the share fully served moved from 0.383 to 0.407; average utility after penalties moved from 9.32 to 9.66.",
+  "The fee works through Fee aware drivers only: at medium demand their idle slots fell from 290.0 to 0.0, while fixed Hold drivers went from 284.2 to 310.8 and simply paid the penalty.",
+  "Who gains at low demand (each driver compared with itself, utility after penalty, P1 - P0): urgent -0.62 points per visit for the average driver (44% of drivers gain); flexible -1.10 points per visit for the average driver (36% of drivers gain).",
+  "Who gains at medium demand (each driver compared with itself, utility after penalty, P1 - P0): urgent +0.99 points per visit for the average driver (85% of drivers gain); flexible +0.04 points per visit for the average driver (53% of drivers gain).",
+  "Who gains at high demand (each driver compared with itself, utility after penalty, P1 - P0): urgent +0.78 points per visit for the average driver (89% of drivers gain); flexible +0.18 points per visit for the average driver (58% of drivers gain).",
+  "Groups that lose on average (demand, type, rule): high/flexible/fee_aware, high/flexible/hold, low/flexible/fee_aware, low/flexible/hold, low/urgent/fee_aware, low/urgent/hold, medium/flexible/fee_aware, medium/flexible/hold, medium/urgent/hold.",
+  "Limit check (everyone on fixed Hold, medium demand): waiting, completion, energy and idle slots are identical under P0 and P1; drivers only pay 2093.2 penalty points per run, so utility after penalty falls by 1.454 per visit. The fee does not help here.",
+  "These are five synthetic seeds with programmed rules and assumed weights: they show how the model responds, not how much waiting a real campus would save."
+]

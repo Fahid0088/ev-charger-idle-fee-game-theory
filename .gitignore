@@ -1,0 +1,24 @@
+# ---- Working notes and helper files (kept local, not part of the project) ----
+CLAUDE.md
+MASTER_PROMPTS.md
+.claude/
+docs/for_me/
+docs/presentation/
+docs/PROGRESS.md
+docs/REQUIREMENTS_TRACE.md
+docs/FINAL_AUDIT.md
+docs/report/drafts/
+
+# ---- Course material (the brief and the original download; data/starter is the checked copy used by the code) ----
+Game Theory Semester Project.pdf
+data/starter_data/
+
+# ---- Python / tools ----
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+
+# ---- Office lock files ----
+~$*

@@ -1,0 +1,254 @@
+{
+  "starter": [
+    {
+      "check": "files present",
+      "passed": true,
+      "message": "8 of 8 files"
+    },
+    {
+      "check": "request counts 720/1440/2160, 60 days",
+      "passed": true,
+      "message": "OK"
+    },
+    {
+      "check": "slots and requests valid",
+      "passed": true,
+      "message": "0 bad rows"
+    },
+    {
+      "check": "one visit per driver per day",
+      "passed": true,
+      "message": "0 repeats"
+    },
+    {
+      "check": "40 drivers, types, weights, rules",
+      "passed": true,
+      "message": "OK"
+    },
+    {
+      "check": "6 chargers x 6 kW, P0 F=0, P1 F=2",
+      "passed": true,
+      "message": "6 chargers, fees {'P0': 0, 'P1': 2}"
+    },
+    {
+      "check": "same inputs for both policies",
+      "passed": true,
+      "message": "identical loads"
+    },
+    {
+      "check": "benchmark game = brief C/H table",
+      "passed": true,
+      "message": "{('C', 'C'): (4, 4), ('C', 'H'): (0, 6), ('H', 'C'): (6, 0), ('H', 'H'): (1, 1)}"
+    }
+  ],
+  "seed_0": [
+    {
+      "check": "files present",
+      "passed": true,
+      "message": "8 of 8 files"
+    },
+    {
+      "check": "request counts 720/1440/2160, 60 days",
+      "passed": true,
+      "message": "OK"
+    },
+    {
+      "check": "slots and requests valid",
+      "passed": true,
+      "message": "0 bad rows"
+    },
+    {
+      "check": "one visit per driver per day",
+      "passed": true,
+      "message": "0 repeats"
+    },
+    {
+      "check": "40 drivers, types, weights, rules",
+      "passed": true,
+      "message": "OK"
+    },
+    {
+      "check": "6 chargers x 6 kW, P0 F=0, P1 F=2",
+      "passed": true,
+      "message": "6 chargers, fees {'P0': 0, 'P1': 2}"
+    },
+    {
+      "check": "same inputs for both policies",
+      "passed": true,
+      "message": "identical loads"
+    },
+    {
+      "check": "benchmark game = brief C/H table",
+      "passed": true,
+      "message": "{('C', 'C'): (4, 4), ('C', 'H'): (0, 6), ('H', 'C'): (6, 0), ('H', 'H'): (1, 1)}"
+    }
+  ],
+  "seed_1": [
+    {
+      "check": "files present",
+      "passed": true,
+      "message": "8 of 8 files"
+    },
+    {
+      "check": "request counts 720/1440/2160, 60 days",
+      "passed": true,
+      "message": "OK"
+    },
+    {
+      "check": "slots and requests valid",
+      "passed": true,
+      "message": "0 bad rows"
+    },
+    {
+      "check": "one visit per driver per day",
+      "passed": true,
+      "message": "0 repeats"
+    },
+    {
+      "check": "40 drivers, types, weights, rules",
+      "passed": true,
+      "message": "OK"
+    },
+    {
+      "check": "6 chargers x 6 kW, P0 F=0, P1 F=2",
+      "passed": true,
+      "message": "6 chargers, fees {'P0': 0, 'P1': 2}"
+    },
+    {
+      "check": "same inputs for both policies",
+      "passed": true,
+      "message": "identical loads"
+    },
+    {
+      "check": "benchmark game = brief C/H table",
+      "passed": true,
+      "message": "{('C', 'C'): (4, 4), ('C', 'H'): (0, 6), ('H', 'C'): (6, 0), ('H', 'H'): (1, 1)}"
+    }
+  ],
+  "seed_2": [
+    {
+      "check": "files present",
+      "passed": true,
+      "message": "8 of 8 files"
+    },
+    {
+      "check": "request counts 720/1440/2160, 60 days",
+      "passed": true,
+      "message": "OK"
+    },
+    {
+      "check": "slots and requests valid",
+      "passed": true,
+      "message": "0 bad rows"
+    },
+    {
+      "check": "one visit per driver per day",
+      "passed": true,
+      "message": "0 repeats"
+    },
+    {
+      "check": "40 drivers, types, weights, rules",
+      "passed": true,
+      "message": "OK"
+    },
+    {
+      "check": "6 chargers x 6 kW, P0 F=0, P1 F=2",
+      "passed": true,
+      "message": "6 chargers, fees {'P0': 0, 'P1': 2}"
+    },
+    {
+      "check": "same inputs for both policies",
+      "passed": true,
+      "message": "identical loads"
+    },
+    {
+      "check": "benchmark game = brief C/H table",
+      "passed": true,
+      "message": "{('C', 'C'): (4, 4), ('C', 'H'): (0, 6), ('H', 'C'): (6, 0), ('H', 'H'): (1, 1)}"
+    }
+  ],
+  "seed_3": [
+    {
+      "check": "files present",
+      "passed": true,
+      "message": "8 of 8 files"
+    },
+    {
+      "check": "request counts 720/1440/2160, 60 days",
+      "passed": true,
+      "message": "OK"
+    },
+    {
+      "check": "slots and requests valid",
+      "passed": true,
+      "message": "0 bad rows"
+    },
+    {
+      "check": "one visit per driver per day",
+      "passed": true,
+      "message": "0 repeats"
+    },
+    {
+      "check": "40 drivers, types, weights, rules",
+      "passed": true,
+      "message": "OK"
+    },
+    {
+      "check": "6 chargers x 6 kW, P0 F=0, P1 F=2",
+      "passed": true,
+      "message": "6 chargers, fees {'P0': 0, 'P1': 2}"
+    },
+    {
+      "check": "same inputs for both policies",
+      "passed": true,
+      "message": "identical loads"
+    },
+    {
+      "check": "benchmark game = brief C/H table",
+      "passed": true,
+      "message": "{('C', 'C'): (4, 4), ('C', 'H'): (0, 6), ('H', 'C'): (6, 0), ('H', 'H'): (1, 1)}"
+    }
+  ],
+  "seed_4": [
+    {
+      "check": "files present",
+      "passed": true,
+      "message": "8 of 8 files"
+    },
+    {
+      "check": "request counts 720/1440/2160, 60 days",
+      "passed": true,
+      "message": "OK"
+    },
+    {
+      "check": "slots and requests valid",
+      "passed": true,
+      "message": "0 bad rows"
+    },
+    {
+      "check": "one visit per driver per day",
+      "passed": true,
+      "message": "0 repeats"
+    },
+    {
+      "check": "40 drivers, types, weights, rules",
+      "passed": true,
+      "message": "OK"
+    },
+    {
+      "check": "6 chargers x 6 kW, P0 F=0, P1 F=2",
+      "passed": true,
+      "message": "6 chargers, fees {'P0': 0, 'P1': 2}"
+    },
+    {
+      "check": "same inputs for both policies",
+      "passed": true,
+      "message": "identical loads"
+    },
+    {
+      "check": "benchmark game = brief C/H table",
+      "passed": true,
+      "message": "{('C', 'C'): (4, 4), ('C', 'H'): (0, 6), ('H', 'C'): (6, 0), ('H', 'H'): (1, 1)}"
+    }
+  ]
+}

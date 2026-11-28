@@ -1,0 +1,376 @@
+{
+  "all_release": {
+    "passed": true,
+    "rows": [
+      {
+        "item": "A.start",
+        "expected": 0,
+        "got": 0,
+        "ok": true
+      },
+      {
+        "item": "A.finish",
+        "expected": 2,
+        "got": 2,
+        "ok": true
+      },
+      {
+        "item": "A.release",
+        "expected": 2,
+        "got": 2,
+        "ok": true
+      },
+      {
+        "item": "A.wait_slots",
+        "expected": 0,
+        "got": 0,
+        "ok": true
+      },
+      {
+        "item": "A.utility",
+        "expected": 12,
+        "got": 12,
+        "ok": true
+      },
+      {
+        "item": "B.start",
+        "expected": 2,
+        "got": 2,
+        "ok": true
+      },
+      {
+        "item": "B.finish",
+        "expected": 3,
+        "got": 3,
+        "ok": true
+      },
+      {
+        "item": "B.release",
+        "expected": 3,
+        "got": 3,
+        "ok": true
+      },
+      {
+        "item": "B.wait_slots",
+        "expected": 2,
+        "got": 2,
+        "ok": true
+      },
+      {
+        "item": "B.utility",
+        "expected": 3,
+        "got": 3,
+        "ok": true
+      },
+      {
+        "item": "C.start",
+        "expected": 3,
+        "got": 3,
+        "ok": true
+      },
+      {
+        "item": "C.finish",
+        "expected": 5,
+        "got": 5,
+        "ok": true
+      },
+      {
+        "item": "C.release",
+        "expected": 5,
+        "got": 5,
+        "ok": true
+      },
+      {
+        "item": "C.wait_slots",
+        "expected": 2,
+        "got": 2,
+        "ok": true
+      },
+      {
+        "item": "C.utility",
+        "expected": 10,
+        "got": 10,
+        "ok": true
+      },
+      {
+        "item": "total_utility",
+        "expected": 25,
+        "got": 25,
+        "ok": true
+      },
+      {
+        "item": "total_wait_slots",
+        "expected": 4,
+        "got": 4,
+        "ok": true
+      },
+      {
+        "item": "delivered_kwh",
+        "expected": 15,
+        "got": 15,
+        "ok": true
+      }
+    ],
+    "visits": [
+      {
+        "request_id": "mini-A",
+        "day": 1,
+        "driver_id": "A",
+        "type": "flexible",
+        "rule": "release",
+        "arrival": 0,
+        "departure": 4,
+        "request_kwh": 6,
+        "charger": "C01",
+        "start": 0,
+        "finish": 2,
+        "release": 2,
+        "energy_kwh": 6,
+        "waiting_slots": 0,
+        "action": "Release",
+        "idle_slots": 0,
+        "hold_end": null,
+        "mode": "done",
+        "fully_served": true,
+        "utility_before_penalty": 12,
+        "penalty": 0,
+        "utility": 12
+      },
+      {
+        "request_id": "mini-B",
+        "day": 1,
+        "driver_id": "B",
+        "type": "urgent",
+        "rule": "release",
+        "arrival": 0,
+        "departure": 5,
+        "request_kwh": 3,
+        "charger": "C01",
+        "start": 2,
+        "finish": 3,
+        "release": 3,
+        "energy_kwh": 3,
+        "waiting_slots": 2,
+        "action": "Release",
+        "idle_slots": 0,
+        "hold_end": null,
+        "mode": "done",
+        "fully_served": true,
+        "utility_before_penalty": 3,
+        "penalty": 0,
+        "utility": 3
+      },
+      {
+        "request_id": "mini-C",
+        "day": 1,
+        "driver_id": "C",
+        "type": "flexible",
+        "rule": "release",
+        "arrival": 1,
+        "departure": 6,
+        "request_kwh": 6,
+        "charger": "C01",
+        "start": 3,
+        "finish": 5,
+        "release": 5,
+        "energy_kwh": 6,
+        "waiting_slots": 2,
+        "action": "Release",
+        "idle_slots": 0,
+        "hold_end": null,
+        "mode": "done",
+        "fully_served": true,
+        "utility_before_penalty": 10,
+        "penalty": 0,
+        "utility": 10
+      }
+    ]
+  },
+  "A_holds_one_slot": {
+    "passed": true,
+    "rows": [
+      {
+        "item": "A.start",
+        "expected": 0,
+        "got": 0,
+        "ok": true
+      },
+      {
+        "item": "A.finish",
+        "expected": 2,
+        "got": 2,
+        "ok": true
+      },
+      {
+        "item": "A.release",
+        "expected": 3,
+        "got": 3,
+        "ok": true
+      },
+      {
+        "item": "A.wait_slots",
+        "expected": 0,
+        "got": 0,
+        "ok": true
+      },
+      {
+        "item": "A.utility",
+        "expected": 14,
+        "got": 14,
+        "ok": true
+      },
+      {
+        "item": "B.start",
+        "expected": 3,
+        "got": 3,
+        "ok": true
+      },
+      {
+        "item": "B.finish",
+        "expected": 4,
+        "got": 4,
+        "ok": true
+      },
+      {
+        "item": "B.release",
+        "expected": 4,
+        "got": 4,
+        "ok": true
+      },
+      {
+        "item": "B.wait_slots",
+        "expected": 3,
+        "got": 3,
+        "ok": true
+      },
+      {
+        "item": "B.utility",
+        "expected": 0,
+        "got": 0,
+        "ok": true
+      },
+      {
+        "item": "C.start",
+        "expected": 4,
+        "got": 4,
+        "ok": true
+      },
+      {
+        "item": "C.finish",
+        "expected": 6,
+        "got": 6,
+        "ok": true
+      },
+      {
+        "item": "C.release",
+        "expected": 6,
+        "got": 6,
+        "ok": true
+      },
+      {
+        "item": "C.wait_slots",
+        "expected": 3,
+        "got": 3,
+        "ok": true
+      },
+      {
+        "item": "C.utility",
+        "expected": 9,
+        "got": 9,
+        "ok": true
+      },
+      {
+        "item": "total_utility",
+        "expected": 23,
+        "got": 23,
+        "ok": true
+      },
+      {
+        "item": "total_wait_slots",
+        "expected": 6,
+        "got": 6,
+        "ok": true
+      },
+      {
+        "item": "delivered_kwh",
+        "expected": 15,
+        "got": 15,
+        "ok": true
+      }
+    ],
+    "visits": [
+      {
+        "request_id": "mini-A",
+        "day": 1,
+        "driver_id": "A",
+        "type": "flexible",
+        "rule": "release",
+        "arrival": 0,
+        "departure": 4,
+        "request_kwh": 6,
+        "charger": "C01",
+        "start": 0,
+        "finish": 2,
+        "release": 3,
+        "energy_kwh": 6,
+        "waiting_slots": 0,
+        "action": "Hold 1",
+        "idle_slots": 1,
+        "hold_end": 3,
+        "mode": "done",
+        "fully_served": true,
+        "utility_before_penalty": 14,
+        "penalty": 0,
+        "utility": 14
+      },
+      {
+        "request_id": "mini-B",
+        "day": 1,
+        "driver_id": "B",
+        "type": "urgent",
+        "rule": "release",
+        "arrival": 0,
+        "departure": 5,
+        "request_kwh": 3,
+        "charger": "C01",
+        "start": 3,
+        "finish": 4,
+        "release": 4,
+        "energy_kwh": 3,
+        "waiting_slots": 3,
+        "action": "Release",
+        "idle_slots": 0,
+        "hold_end": null,
+        "mode": "done",
+        "fully_served": true,
+        "utility_before_penalty": 0,
+        "penalty": 0,
+        "utility": 0
+      },
+      {
+        "request_id": "mini-C",
+        "day": 1,
+        "driver_id": "C",
+        "type": "flexible",
+        "rule": "release",
+        "arrival": 1,
+        "departure": 6,
+        "request_kwh": 6,
+        "charger": "C01",
+        "start": 4,
+        "finish": 6,
+        "release": 6,
+        "energy_kwh": 6,
+        "waiting_slots": 3,
+        "action": "Release",
+        "idle_slots": 0,
+        "hold_end": null,
+        "mode": "done",
+        "fully_served": true,
+        "utility_before_penalty": 9,
+        "penalty": 0,
+        "utility": 9
+      }
+    ]
+  }
+}

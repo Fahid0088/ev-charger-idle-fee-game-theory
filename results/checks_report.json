@@ -1,0 +1,42 @@
+[
+  {
+    "check": "40 runs present (30 main + 10 limit)",
+    "passed": true,
+    "detail": "30 main + 10 limit runs for seeds [0, 1, 2, 3, 4]"
+  },
+  {
+    "check": "no charger serves two drivers; energy rules; unserved wait; summary = visits.csv",
+    "passed": true,
+    "detail": "40 runs checked"
+  },
+  {
+    "check": "P0 and P1 use identical inputs per seed",
+    "passed": true,
+    "detail": "sha256 of 5 input files"
+  },
+  {
+    "check": "identical inputs give identical results",
+    "passed": true,
+    "detail": "[(0, 'low', 'P0'), (2, 'medium', 'P1'), (4, 'high', 'P1')]"
+  },
+  {
+    "check": "a rule sees only its own private row",
+    "passed": true,
+    "detail": "choose_hold('own', 'last_visit', 't', 'departure', 'fee')"
+  },
+  {
+    "check": "limit check: fee changes no behaviour",
+    "passed": true,
+    "detail": "only penalty and utility after change"
+  },
+  {
+    "check": "mini case (both scenarios, per driver)",
+    "passed": true,
+    "detail": "36 values"
+  },
+  {
+    "check": "game theory golden values",
+    "passed": true,
+    "detail": "33 values"
+  }
+]

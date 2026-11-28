@@ -1,0 +1,1661 @@
+{
+  "3A_normal_extensive": {
+    "table": {
+      "CC": [
+        4,
+        4
+      ],
+      "CH": [
+        0,
+        6
+      ],
+      "HC": [
+        6,
+        0
+      ],
+      "HH": [
+        1,
+        1
+      ]
+    },
+    "best_responses_p1": {
+      "C": [
+        "H"
+      ],
+      "H": [
+        "H"
+      ]
+    },
+    "best_responses_p2": {
+      "C": [
+        "H"
+      ],
+      "H": [
+        "H"
+      ]
+    },
+    "pure_nash": [
+      "HH"
+    ],
+    "nash_payoffs": [
+      1,
+      1
+    ],
+    "best_joint": "CC",
+    "best_joint_payoffs": [
+      4,
+      4
+    ],
+    "best_joint_total": 8,
+    "sequential": {
+      "p1": "H",
+      "p2_plan": {
+        "C": "H",
+        "H": "H"
+      },
+      "path": [
+        "H",
+        "H"
+      ],
+      "payoffs": [
+        1,
+        1
+      ],
+      "steps": [
+        "After P1 plays C, P2 compares C=4 with H=6 and picks H.",
+        "After P1 plays H, P2 compares C=0 with H=1 and picks H.",
+        "P1 expects C -> 0 and H -> 1, so P1 picks H.",
+        "Path H -> H with payoffs (1, 1)."
+      ]
+    },
+    "imperfect_info_nash": [
+      "HH"
+    ],
+    "steps": [
+      "Best responses: against C, H pays 6 > 4; against H, H pays 1 > 0. This holds for both players.",
+      "So H strictly dominates C, and the only pure Nash equilibrium is (H,H) with payoffs (1,1).",
+      "The best joint outcome is (C,C) with (4,4), total 8. Both would gain, but each is tempted to hold: this is a prisoner's dilemma.",
+      "After P1 plays C, P2 compares C=4 with H=6 and picks H.",
+      "After P1 plays H, P2 compares C=0 with H=1 and picks H.",
+      "P1 expects C -> 0 and H -> 1, so P1 picks H.",
+      "Path H -> H with payoffs (1, 1).",
+      "Complete strategies: P1 = H; P2 = (H after C, H after H). Seeing P1's move does not rescue cooperation.",
+      "Hidden move: P2's two nodes form ONE information set, so P2 must pick the same action at both. P2 then has only 2 strategies (C or H), and the game is the normal form again: Nash (H,H).",
+      "This is imperfect information (P2 cannot see P1's move) with perfect recall: each player moves only once, so nobody can forget an earlier move or observation of their own."
+    ]
+  },
+  "3B_memory_tree": {
+    "leaves": {
+      "LLL": [
+        1,
+        3
+      ],
+      "LLR": [
+        8,
+        4
+      ],
+      "LRL": [
+        6,
+        1
+      ],
+      "LRR": [
+        0,
+        2
+      ],
+      "RLL": [
+        6,
+        5
+      ],
+      "RLR": [
+        2,
+        2
+      ],
+      "RRL": [
+        3,
+        4
+      ],
+      "RRR": [
+        1,
+        1
+      ]
+    },
+    "full_information": {
+      "choices": {
+        "LL": "R",
+        "LR": "L",
+        "RL": "L",
+        "RR": "L",
+        "L": "L",
+        "R": "L",
+        "": "L"
+      },
+      "path": [
+        "L",
+        "L",
+        "R"
+      ],
+      "payoffs": [
+        8,
+        4
+      ],
+      "steps": [
+        "P1 at LL: L gives 1, R gives 8 -> R (8, 4)",
+        "P1 at LR: L gives 6, R gives 0 -> L (6, 1)",
+        "P1 at RL: L gives 6, R gives 2 -> L (6, 5)",
+        "P1 at RR: L gives 3, R gives 1 -> L (3, 4)",
+        "P2 after L: L gives P2 4, R gives 1 -> L (8, 4)",
+        "P2 after R: L gives P2 5, R gives 4 -> L (6, 5)",
+        "P1 at the root: L gives 8, R gives 6 -> L",
+        "Solution path L-L-R with payoffs (8, 4)"
+      ]
+    },
+    "settings": {
+      "full_information": {
+        "info_sets": [
+          [
+            ""
+          ],
+          [
+            "LL"
+          ],
+          [
+            "LR"
+          ],
+          [
+            "RL"
+          ],
+          [
+            "RR"
+          ]
+        ],
+        "valid": true,
+        "perfect_recall": true,
+        "what_p1_knows": "P1 knows everything: at its second move it remembers its own first move and sees P2's move."
+      },
+      "forget_own_first_action": {
+        "info_sets": [
+          [
+            ""
+          ],
+          [
+            "LL",
+            "RL"
+          ],
+          [
+            "LR",
+            "RR"
+          ]
+        ],
+        "valid": true,
+        "perfect_recall": false,
+        "what_p1_knows": "P1 knows it is at its second move and sees P2's action, but has forgotten its own first move: after P2 plays L it cannot tell (L,L) from (R,L)."
+      },
+      "forget_the_stage": {
+        "info_sets": [
+          [
+            "",
+            "LL",
+            "LR",
+            "RL",
+            "RR"
+          ]
+        ],
+        "valid": true,
+        "perfect_recall": false,
+        "what_p1_knows": "P1 has no clock, counter, memory of earlier choices or view of P2's action: it cannot even tell its first move from its second, so it must use one rule at all five nodes."
+      }
+    },
+    "steps": [
+      "Shared information-set nodes are never solved as separate choices: P1 must pick ONE action for the whole set. A full equilibrium for the memory-loss versions is not required by the brief.",
+      "Forget own first action breaks perfect recall: (L,L) and (R,L) differ in P1's own earlier move.",
+      "Forget the stage is stronger: the root and the later nodes are joined, so P1 cannot even count its moves."
+    ]
+  },
+  "3C_mixed_behavioral": {
+    "payoffs": {
+      "LL": 1,
+      "LR": 8,
+      "RL": 6,
+      "RR": 2
+    },
+    "cases": {
+      "mixed_lottery": {
+        "probabilities": {
+          "LL": 0.5,
+          "LR": 0.0,
+          "RL": 0.0,
+          "RR": 0.5
+        },
+        "total_probability": 1.0,
+        "expected_payoff": 1.5
+      },
+      "fresh_draws_forgotten_stage": {
+        "probabilities": {
+          "LL": 0.25,
+          "LR": 0.25,
+          "RL": 0.25,
+          "RR": 0.25
+        },
+        "total_probability": 1.0,
+        "expected_payoff": 4.25
+      },
+      "recall_behavioral": {
+        "probabilities": {
+          "LL": 0.5,
+          "LR": 0.0,
+          "RL": 0.0,
+          "RR": 0.5
+        },
+        "total_probability": 1.0,
+        "expected_payoff": 1.5
+      }
+    },
+    "fresh_draw_curve": [
+      {
+        "p": 0.0,
+        "expected": 2.0
+      },
+      {
+        "p": 0.01,
+        "expected": 2.0989
+      },
+      {
+        "p": 0.02,
+        "expected": 2.1956
+      },
+      {
+        "p": 0.03,
+        "expected": 2.2901
+      },
+      {
+        "p": 0.04,
+        "expected": 2.3824
+      },
+      {
+        "p": 0.05,
+        "expected": 2.4725
+      },
+      {
+        "p": 0.06,
+        "expected": 2.5604
+      },
+      {
+        "p": 0.07,
+        "expected": 2.6461
+      },
+      {
+        "p": 0.08,
+        "expected": 2.7296
+      },
+      {
+        "p": 0.09,
+        "expected": 2.8109
+      },
+      {
+        "p": 0.1,
+        "expected": 2.89
+      },
+      {
+        "p": 0.11,
+        "expected": 2.9669
+      },
+      {
+        "p": 0.12,
+        "expected": 3.0416
+      },
+      {
+        "p": 0.13,
+        "expected": 3.1141
+      },
+      {
+        "p": 0.14,
+        "expected": 3.1844
+      },
+      {
+        "p": 0.15,
+        "expected": 3.2525
+      },
+      {
+        "p": 0.16,
+        "expected": 3.3184
+      },
+      {
+        "p": 0.17,
+        "expected": 3.3821
+      },
+      {
+        "p": 0.18,
+        "expected": 3.4436
+      },
+      {
+        "p": 0.19,
+        "expected": 3.5029
+      },
+      {
+        "p": 0.2,
+        "expected": 3.56
+      },
+      {
+        "p": 0.21,
+        "expected": 3.6149
+      },
+      {
+        "p": 0.22,
+        "expected": 3.6676
+      },
+      {
+        "p": 0.23,
+        "expected": 3.7181
+      },
+      {
+        "p": 0.24,
+        "expected": 3.7664
+      },
+      {
+        "p": 0.25,
+        "expected": 3.8125
+      },
+      {
+        "p": 0.26,
+        "expected": 3.8564
+      },
+      {
+        "p": 0.27,
+        "expected": 3.8981
+      },
+      {
+        "p": 0.28,
+        "expected": 3.9376
+      },
+      {
+        "p": 0.29,
+        "expected": 3.9749
+      },
+      {
+        "p": 0.3,
+        "expected": 4.01
+      },
+      {
+        "p": 0.31,
+        "expected": 4.0429
+      },
+      {
+        "p": 0.32,
+        "expected": 4.0736
+      },
+      {
+        "p": 0.33,
+        "expected": 4.1021
+      },
+      {
+        "p": 0.34,
+        "expected": 4.1284
+      },
+      {
+        "p": 0.35,
+        "expected": 4.1525
+      },
+      {
+        "p": 0.36,
+        "expected": 4.1744
+      },
+      {
+        "p": 0.37,
+        "expected": 4.1941
+      },
+      {
+        "p": 0.38,
+        "expected": 4.2116
+      },
+      {
+        "p": 0.39,
+        "expected": 4.2269
+      },
+      {
+        "p": 0.4,
+        "expected": 4.24
+      },
+      {
+        "p": 0.41,
+        "expected": 4.2509
+      },
+      {
+        "p": 0.42,
+        "expected": 4.2596
+      },
+      {
+        "p": 0.43,
+        "expected": 4.2661
+      },
+      {
+        "p": 0.44,
+        "expected": 4.2704
+      },
+      {
+        "p": 0.45,
+        "expected": 4.2725
+      },
+      {
+        "p": 0.46,
+        "expected": 4.2724
+      },
+      {
+        "p": 0.47,
+        "expected": 4.2701
+      },
+      {
+        "p": 0.48,
+        "expected": 4.2656
+      },
+      {
+        "p": 0.49,
+        "expected": 4.2589
+      },
+      {
+        "p": 0.5,
+        "expected": 4.25
+      },
+      {
+        "p": 0.51,
+        "expected": 4.2389
+      },
+      {
+        "p": 0.52,
+        "expected": 4.2256
+      },
+      {
+        "p": 0.53,
+        "expected": 4.2101
+      },
+      {
+        "p": 0.54,
+        "expected": 4.1924
+      },
+      {
+        "p": 0.55,
+        "expected": 4.1725
+      },
+      {
+        "p": 0.56,
+        "expected": 4.1504
+      },
+      {
+        "p": 0.57,
+        "expected": 4.1261
+      },
+      {
+        "p": 0.58,
+        "expected": 4.0996
+      },
+      {
+        "p": 0.59,
+        "expected": 4.0709
+      },
+      {
+        "p": 0.6,
+        "expected": 4.04
+      },
+      {
+        "p": 0.61,
+        "expected": 4.0069
+      },
+      {
+        "p": 0.62,
+        "expected": 3.9716
+      },
+      {
+        "p": 0.63,
+        "expected": 3.9341
+      },
+      {
+        "p": 0.64,
+        "expected": 3.8944
+      },
+      {
+        "p": 0.65,
+        "expected": 3.8525
+      },
+      {
+        "p": 0.66,
+        "expected": 3.8084
+      },
+      {
+        "p": 0.67,
+        "expected": 3.7621
+      },
+      {
+        "p": 0.68,
+        "expected": 3.7136
+      },
+      {
+        "p": 0.69,
+        "expected": 3.6629
+      },
+      {
+        "p": 0.7,
+        "expected": 3.61
+      },
+      {
+        "p": 0.71,
+        "expected": 3.5549
+      },
+      {
+        "p": 0.72,
+        "expected": 3.4976
+      },
+      {
+        "p": 0.73,
+        "expected": 3.4381
+      },
+      {
+        "p": 0.74,
+        "expected": 3.3764
+      },
+      {
+        "p": 0.75,
+        "expected": 3.3125
+      },
+      {
+        "p": 0.76,
+        "expected": 3.2464
+      },
+      {
+        "p": 0.77,
+        "expected": 3.1781
+      },
+      {
+        "p": 0.78,
+        "expected": 3.1076
+      },
+      {
+        "p": 0.79,
+        "expected": 3.0349
+      },
+      {
+        "p": 0.8,
+        "expected": 2.96
+      },
+      {
+        "p": 0.81,
+        "expected": 2.8829
+      },
+      {
+        "p": 0.82,
+        "expected": 2.8036
+      },
+      {
+        "p": 0.83,
+        "expected": 2.7221
+      },
+      {
+        "p": 0.84,
+        "expected": 2.6384
+      },
+      {
+        "p": 0.85,
+        "expected": 2.5525
+      },
+      {
+        "p": 0.86,
+        "expected": 2.4644
+      },
+      {
+        "p": 0.87,
+        "expected": 2.3741
+      },
+      {
+        "p": 0.88,
+        "expected": 2.2816
+      },
+      {
+        "p": 0.89,
+        "expected": 2.1869
+      },
+      {
+        "p": 0.9,
+        "expected": 2.09
+      },
+      {
+        "p": 0.91,
+        "expected": 1.9909
+      },
+      {
+        "p": 0.92,
+        "expected": 1.8896
+      },
+      {
+        "p": 0.93,
+        "expected": 1.7861
+      },
+      {
+        "p": 0.94,
+        "expected": 1.6804
+      },
+      {
+        "p": 0.95,
+        "expected": 1.5725
+      },
+      {
+        "p": 0.96,
+        "expected": 1.4624
+      },
+      {
+        "p": 0.97,
+        "expected": 1.3501
+      },
+      {
+        "p": 0.98,
+        "expected": 1.2356
+      },
+      {
+        "p": 0.99,
+        "expected": 1.1189
+      },
+      {
+        "p": 1.0,
+        "expected": 1.0
+      }
+    ],
+    "steps": [
+      "Mixed lottery: 0.5 x LL(1) + 0.5 x RR(2) = 1.5. LR and RL can never happen: the plan is fixed before play.",
+      "Fresh 50-50 draws at both visits: 0.25 x (1 + 8 + 6 + 2) = 17/4 = 4.25. LR and RL now happen too.",
+      "With perfect recall: randomise 50-50 at the first visit, then repeat the remembered move. This gives LL 0.5 and RR 0.5, exactly the mixed lottery (Kuhn's theorem: with perfect recall the two kinds agree).",
+      "Each distribution sums to 1.",
+      "The forgotten-stage player cannot copy this: it cannot tell the first visit from the second and does not remember its earlier move, so 'repeat my first action' is not a rule it can follow. Its behavioral draws reach outcomes (LR, RL) that no mixed strategy over its plans can reach."
+    ]
+  },
+  "4A_repeated": {
+    "finite_rounds": 3,
+    "finite_outcome": [
+      "HH",
+      "HH",
+      "HH"
+    ],
+    "finite_total_undiscounted": 3,
+    "threshold": 0.4,
+    "comparisons": [
+      {
+        "delta": 0.2,
+        "cooperate": 5.0,
+        "deviate": 6.25,
+        "better": "deviate",
+        "cooperate_twice_then_deviate": 5.05,
+        "finite_3_round_total_HH": 1.24
+      },
+      {
+        "delta": 0.5,
+        "cooperate": 8.0,
+        "deviate": 7.0,
+        "better": "cooperate",
+        "cooperate_twice_then_deviate": 7.75,
+        "finite_3_round_total_HH": 1.75
+      }
+    ],
+    "punishment_best_response": true,
+    "curve": [
+      {
+        "delta": 0.0,
+        "cooperate": 4.0,
+        "deviate": 6.0
+      },
+      {
+        "delta": 0.01,
+        "cooperate": 4.0404,
+        "deviate": 6.0101
+      },
+      {
+        "delta": 0.02,
+        "cooperate": 4.0816,
+        "deviate": 6.0204
+      },
+      {
+        "delta": 0.03,
+        "cooperate": 4.1237,
+        "deviate": 6.0309
+      },
+      {
+        "delta": 0.04,
+        "cooperate": 4.1667,
+        "deviate": 6.0417
+      },
+      {
+        "delta": 0.05,
+        "cooperate": 4.2105,
+        "deviate": 6.0526
+      },
+      {
+        "delta": 0.06,
+        "cooperate": 4.2553,
+        "deviate": 6.0638
+      },
+      {
+        "delta": 0.07,
+        "cooperate": 4.3011,
+        "deviate": 6.0753
+      },
+      {
+        "delta": 0.08,
+        "cooperate": 4.3478,
+        "deviate": 6.087
+      },
+      {
+        "delta": 0.09,
+        "cooperate": 4.3956,
+        "deviate": 6.0989
+      },
+      {
+        "delta": 0.1,
+        "cooperate": 4.4444,
+        "deviate": 6.1111
+      },
+      {
+        "delta": 0.11,
+        "cooperate": 4.4944,
+        "deviate": 6.1236
+      },
+      {
+        "delta": 0.12,
+        "cooperate": 4.5455,
+        "deviate": 6.1364
+      },
+      {
+        "delta": 0.13,
+        "cooperate": 4.5977,
+        "deviate": 6.1494
+      },
+      {
+        "delta": 0.14,
+        "cooperate": 4.6512,
+        "deviate": 6.1628
+      },
+      {
+        "delta": 0.15,
+        "cooperate": 4.7059,
+        "deviate": 6.1765
+      },
+      {
+        "delta": 0.16,
+        "cooperate": 4.7619,
+        "deviate": 6.1905
+      },
+      {
+        "delta": 0.17,
+        "cooperate": 4.8193,
+        "deviate": 6.2048
+      },
+      {
+        "delta": 0.18,
+        "cooperate": 4.878,
+        "deviate": 6.2195
+      },
+      {
+        "delta": 0.19,
+        "cooperate": 4.9383,
+        "deviate": 6.2346
+      },
+      {
+        "delta": 0.2,
+        "cooperate": 5.0,
+        "deviate": 6.25
+      },
+      {
+        "delta": 0.21,
+        "cooperate": 5.0633,
+        "deviate": 6.2658
+      },
+      {
+        "delta": 0.22,
+        "cooperate": 5.1282,
+        "deviate": 6.2821
+      },
+      {
+        "delta": 0.23,
+        "cooperate": 5.1948,
+        "deviate": 6.2987
+      },
+      {
+        "delta": 0.24,
+        "cooperate": 5.2632,
+        "deviate": 6.3158
+      },
+      {
+        "delta": 0.25,
+        "cooperate": 5.3333,
+        "deviate": 6.3333
+      },
+      {
+        "delta": 0.26,
+        "cooperate": 5.4054,
+        "deviate": 6.3514
+      },
+      {
+        "delta": 0.27,
+        "cooperate": 5.4795,
+        "deviate": 6.3699
+      },
+      {
+        "delta": 0.28,
+        "cooperate": 5.5556,
+        "deviate": 6.3889
+      },
+      {
+        "delta": 0.29,
+        "cooperate": 5.6338,
+        "deviate": 6.4085
+      },
+      {
+        "delta": 0.3,
+        "cooperate": 5.7143,
+        "deviate": 6.4286
+      },
+      {
+        "delta": 0.31,
+        "cooperate": 5.7971,
+        "deviate": 6.4493
+      },
+      {
+        "delta": 0.32,
+        "cooperate": 5.8824,
+        "deviate": 6.4706
+      },
+      {
+        "delta": 0.33,
+        "cooperate": 5.9701,
+        "deviate": 6.4925
+      },
+      {
+        "delta": 0.34,
+        "cooperate": 6.0606,
+        "deviate": 6.5152
+      },
+      {
+        "delta": 0.35,
+        "cooperate": 6.1538,
+        "deviate": 6.5385
+      },
+      {
+        "delta": 0.36,
+        "cooperate": 6.25,
+        "deviate": 6.5625
+      },
+      {
+        "delta": 0.37,
+        "cooperate": 6.3492,
+        "deviate": 6.5873
+      },
+      {
+        "delta": 0.38,
+        "cooperate": 6.4516,
+        "deviate": 6.6129
+      },
+      {
+        "delta": 0.39,
+        "cooperate": 6.5574,
+        "deviate": 6.6393
+      },
+      {
+        "delta": 0.4,
+        "cooperate": 6.6667,
+        "deviate": 6.6667
+      },
+      {
+        "delta": 0.41,
+        "cooperate": 6.7797,
+        "deviate": 6.6949
+      },
+      {
+        "delta": 0.42,
+        "cooperate": 6.8966,
+        "deviate": 6.7241
+      },
+      {
+        "delta": 0.43,
+        "cooperate": 7.0175,
+        "deviate": 6.7544
+      },
+      {
+        "delta": 0.44,
+        "cooperate": 7.1429,
+        "deviate": 6.7857
+      },
+      {
+        "delta": 0.45,
+        "cooperate": 7.2727,
+        "deviate": 6.8182
+      },
+      {
+        "delta": 0.46,
+        "cooperate": 7.4074,
+        "deviate": 6.8519
+      },
+      {
+        "delta": 0.47,
+        "cooperate": 7.5472,
+        "deviate": 6.8868
+      },
+      {
+        "delta": 0.48,
+        "cooperate": 7.6923,
+        "deviate": 6.9231
+      },
+      {
+        "delta": 0.49,
+        "cooperate": 7.8431,
+        "deviate": 6.9608
+      },
+      {
+        "delta": 0.5,
+        "cooperate": 8.0,
+        "deviate": 7.0
+      },
+      {
+        "delta": 0.51,
+        "cooperate": 8.1633,
+        "deviate": 7.0408
+      },
+      {
+        "delta": 0.52,
+        "cooperate": 8.3333,
+        "deviate": 7.0833
+      },
+      {
+        "delta": 0.53,
+        "cooperate": 8.5106,
+        "deviate": 7.1277
+      },
+      {
+        "delta": 0.54,
+        "cooperate": 8.6957,
+        "deviate": 7.1739
+      },
+      {
+        "delta": 0.55,
+        "cooperate": 8.8889,
+        "deviate": 7.2222
+      },
+      {
+        "delta": 0.56,
+        "cooperate": 9.0909,
+        "deviate": 7.2727
+      },
+      {
+        "delta": 0.57,
+        "cooperate": 9.3023,
+        "deviate": 7.3256
+      },
+      {
+        "delta": 0.58,
+        "cooperate": 9.5238,
+        "deviate": 7.381
+      },
+      {
+        "delta": 0.59,
+        "cooperate": 9.7561,
+        "deviate": 7.439
+      },
+      {
+        "delta": 0.6,
+        "cooperate": 10.0,
+        "deviate": 7.5
+      },
+      {
+        "delta": 0.61,
+        "cooperate": 10.2564,
+        "deviate": 7.5641
+      },
+      {
+        "delta": 0.62,
+        "cooperate": 10.5263,
+        "deviate": 7.6316
+      },
+      {
+        "delta": 0.63,
+        "cooperate": 10.8108,
+        "deviate": 7.7027
+      },
+      {
+        "delta": 0.64,
+        "cooperate": 11.1111,
+        "deviate": 7.7778
+      },
+      {
+        "delta": 0.65,
+        "cooperate": 11.4286,
+        "deviate": 7.8571
+      },
+      {
+        "delta": 0.66,
+        "cooperate": 11.7647,
+        "deviate": 7.9412
+      },
+      {
+        "delta": 0.67,
+        "cooperate": 12.1212,
+        "deviate": 8.0303
+      },
+      {
+        "delta": 0.68,
+        "cooperate": 12.5,
+        "deviate": 8.125
+      },
+      {
+        "delta": 0.69,
+        "cooperate": 12.9032,
+        "deviate": 8.2258
+      },
+      {
+        "delta": 0.7,
+        "cooperate": 13.3333,
+        "deviate": 8.3333
+      },
+      {
+        "delta": 0.71,
+        "cooperate": 13.7931,
+        "deviate": 8.4483
+      },
+      {
+        "delta": 0.72,
+        "cooperate": 14.2857,
+        "deviate": 8.5714
+      },
+      {
+        "delta": 0.73,
+        "cooperate": 14.8148,
+        "deviate": 8.7037
+      },
+      {
+        "delta": 0.74,
+        "cooperate": 15.3846,
+        "deviate": 8.8462
+      },
+      {
+        "delta": 0.75,
+        "cooperate": 16.0,
+        "deviate": 9.0
+      },
+      {
+        "delta": 0.76,
+        "cooperate": 16.6667,
+        "deviate": 9.1667
+      },
+      {
+        "delta": 0.77,
+        "cooperate": 17.3913,
+        "deviate": 9.3478
+      },
+      {
+        "delta": 0.78,
+        "cooperate": 18.1818,
+        "deviate": 9.5455
+      },
+      {
+        "delta": 0.79,
+        "cooperate": 19.0476,
+        "deviate": 9.7619
+      },
+      {
+        "delta": 0.8,
+        "cooperate": 20.0,
+        "deviate": 10.0
+      },
+      {
+        "delta": 0.81,
+        "cooperate": 21.0526,
+        "deviate": 10.2632
+      },
+      {
+        "delta": 0.82,
+        "cooperate": 22.2222,
+        "deviate": 10.5556
+      },
+      {
+        "delta": 0.83,
+        "cooperate": 23.5294,
+        "deviate": 10.8824
+      },
+      {
+        "delta": 0.84,
+        "cooperate": 25.0,
+        "deviate": 11.25
+      },
+      {
+        "delta": 0.85,
+        "cooperate": 26.6667,
+        "deviate": 11.6667
+      },
+      {
+        "delta": 0.86,
+        "cooperate": 28.5714,
+        "deviate": 12.1429
+      },
+      {
+        "delta": 0.87,
+        "cooperate": 30.7692,
+        "deviate": 12.6923
+      },
+      {
+        "delta": 0.88,
+        "cooperate": 33.3333,
+        "deviate": 13.3333
+      },
+      {
+        "delta": 0.89,
+        "cooperate": 36.3636,
+        "deviate": 14.0909
+      },
+      {
+        "delta": 0.9,
+        "cooperate": 40.0,
+        "deviate": 15.0
+      },
+      {
+        "delta": 0.91,
+        "cooperate": 44.4444,
+        "deviate": 16.1111
+      },
+      {
+        "delta": 0.92,
+        "cooperate": 50.0,
+        "deviate": 17.5
+      },
+      {
+        "delta": 0.93,
+        "cooperate": 57.1429,
+        "deviate": 19.2857
+      },
+      {
+        "delta": 0.94,
+        "cooperate": 66.6667,
+        "deviate": 21.6667
+      },
+      {
+        "delta": 0.95,
+        "cooperate": 80.0,
+        "deviate": 25.0
+      },
+      {
+        "delta": 0.96,
+        "cooperate": 100.0,
+        "deviate": 30.0
+      },
+      {
+        "delta": 0.97,
+        "cooperate": 133.3333,
+        "deviate": 38.3333
+      },
+      {
+        "delta": 0.98,
+        "cooperate": 200.0,
+        "deviate": 55.0
+      },
+      {
+        "delta": 0.99,
+        "cooperate": 400.0,
+        "deviate": 105.0
+      }
+    ],
+    "steps": [
+      "Finite, 3 known rounds: round 3 is a one-shot prisoner's dilemma, so both play H.",
+      "Round 3 is fixed whatever happens, so round 2 is also one-shot -> H; the same for round 1.",
+      "Outcome (H,H) in all three rounds: 1 + 1 + 1 = 3 each (or 1 + d + d^2 with discounting).",
+      "Infinite, grim trigger: start with C, keep C while every past outcome was CC, after any H play H forever.",
+      "d is the weight on a payoff one round later (0 <= d < 1): tomorrow's 4 is worth 4d today.",
+      "Cooperate forever: 4 + 4d + 4d^2 + ... = 4/(1-d).  Deviate now: 6 + d + d^2 + ... = 6 + d/(1-d).",
+      "Cooperate iff 4/(1-d) >= 6 + d/(1-d). Multiply by (1-d) > 0: 4 >= 6(1-d) + d = 6 - 5d.",
+      "So 5d >= 2, i.e. d >= 2/5 = 0.4.",
+      "d = 0.2: 4/0.8 = 5.0 < 6 + 0.2/0.8 = 6.25 -> deviating pays; cooperation fails.",
+      "d = 0.5: 4/0.5 = 8.0 > 6 + 0.5/0.5 = 7.0 -> cooperation is sustained.",
+      "Punishment check: if the other plays H forever, H gives 1 > 0 from C, so H is a best response and the threat is credible.",
+      "Extension (cooperate twice, then deviate): 4 + 4d + 6d^2 + d^3/(1-d) = 5.05 at d=0.2 (> 5.0) and 7.75 at d=0.5 (< 8.0), the same threshold logic.",
+      "The 60-day queue test is finite and its drivers follow fixed rules, so it does not prove the infinite-game result."
+    ]
+  },
+  "4B_bayesian": {
+    "prior_urgent": 0.3,
+    "fee": 1.5,
+    "plan": {
+      "urgent": "C",
+      "flexible": "H"
+    },
+    "expected_payoffs": {
+      "urgent": {
+        "C": 1.2,
+        "H": 1.0
+      },
+      "flexible": {
+        "C": 1.2,
+        "H": 2.0
+      }
+    },
+    "checks": [
+      {
+        "player": 1,
+        "type": "urgent",
+        "C": 1.2,
+        "H": 1.0,
+        "plan": "C",
+        "plan_is_best": true,
+        "margin": 0.2
+      },
+      {
+        "player": 1,
+        "type": "flexible",
+        "C": 1.2,
+        "H": 2.0,
+        "plan": "H",
+        "plan_is_best": true,
+        "margin": 0.8
+      },
+      {
+        "player": 2,
+        "type": "urgent",
+        "C": 1.2,
+        "H": 1.0,
+        "plan": "C",
+        "plan_is_best": true,
+        "margin": 0.2
+      },
+      {
+        "player": 2,
+        "type": "flexible",
+        "C": 1.2,
+        "H": 2.0,
+        "plan": "H",
+        "plan_is_best": true,
+        "margin": 0.8
+      }
+    ],
+    "is_bayesian_nash": true,
+    "steps": [
+      "The opponent follows the plan, so it plays C with probability 0.30 (Urgent) and H with 0.70 (Flexible).",
+      "Own H payoffs: Urgent 6-1.5 = 4.5 vs C and 1-1.5 = -0.5 vs H; Flexible adds 1: 5.5 and 0.5.",
+      "Urgent C = 0.30 x 4 + 0.70 x 0 = 1.20",
+      "Urgent H = 0.30 x 4.5 + 0.70 x (-0.5) = 1.00",
+      "Flexible C = 0.30 x 4 + 0.70 x 0 = 1.20",
+      "Flexible H = 0.30 x 5.5 + 0.70 x 0.5 = 2.00",
+      "Urgent: C (1.20) > H (1.00), so C is best. Flexible: H (2.00) > C (1.20), so H is best.",
+      "The game is symmetric, so player 2 gives the same numbers. No type of either player gains by changing its own choice alone: the plan IS a Bayesian Nash equilibrium.",
+      "Margins of stability: Urgent 0.20, Flexible 0.80. The prior 0.30 is assumed, not the share of urgent drivers in any generated sample."
+    ]
+  },
+  "5A_evolutionary": {
+    "paths": {
+      "F0": [
+        0.5,
+        0.48125,
+        0.46276041259765627,
+        0.44457733428688534,
+        0.4267419809867306,
+        0.40929055369828726,
+        0.3922542182608359,
+        0.3756591851779037,
+        0.35952687381271337,
+        0.34387414463151444,
+        0.3287135834340283,
+        0.3140538224572245,
+        0.29989988467266193,
+        0.28625353933309816,
+        0.2731136587004578,
+        0.2604765677749057,
+        0.2483363806463667,
+        0.23668531873849474,
+        0.22551400767055907,
+        0.2148117507064507,
+        0.2045667777901244,
+        0.1947664699932529,
+        0.1853975598413632,
+        0.17644630846126613,
+        0.1678986608289311,
+        0.15974038061671247,
+        0.15195716626422345,
+        0.14453474994824547,
+        0.13745898112140018,
+        0.13071589624180324,
+        0.12429177623892602
+      ],
+      "F2": [
+        0.5,
+        0.50625,
+        0.5124209106445312,
+        0.5185118881002404,
+        0.5245222394409091,
+        0.5304514152526697,
+        0.5362990022073884,
+        0.542064715650903,
+        0.5477483922478568,
+        0.5533499827200732,
+        0.5588695447108079,
+        0.5643072358028355,
+        0.5696633067141932,
+        0.5749380946915382,
+        0.5801320171174912,
+        0.5852455653450297,
+        0.5902792987689799,
+        0.5952338391419112,
+        0.6001098651392729,
+        0.6049081071764073,
+        0.6096293424781206,
+        0.6142743903997766,
+        0.6188441079973872,
+        0.6233393858428871,
+        0.6277611440796873,
+        0.6321103287126876,
+        0.6363879081261693,
+        0.6405948698223835,
+        0.6447322173731697,
+        0.6488009675765806,
+        0.6528021478102318
+      ]
+    },
+    "first_step_no_fee": {
+      "fC": 2.0,
+      "fH": 3.5,
+      "x_next": 0.48125
+    },
+    "final": {
+      "F0": 0.12429177623892602,
+      "F2": 0.6528021478102318
+    },
+    "in_bounds": true,
+    "steps": [
+      "First no-fee step by hand: fC = 4 x 0.5 = 2; fH = 6 x 0.5 + 1 x 0.5 = 3.5; x_next = 0.5 + 0.05 x 0.5 x 0.5 x (2 - 3.5) = 0.48125.",
+      "F = 0: fC - fH = 4x - (6x + 1 - x) = -(1 + x) < 0, so C (release) becomes LESS common.",
+      "F = 2: fH = 4x - (1 - x) = 5x - 1, so fC - fH = 1 - x > 0, and C becomes MORE common.",
+      "After 30 updates: x = 0.1243 with no fee and x = 0.6528 with F = 2; every share stays between 0 and 1.",
+      "This is a model path over 30 updates, not a proof of an evolutionarily stable strategy and not a forecast of real drivers."
+    ]
+  },
+  "trees_dot": {
+    "ch_sequential": "digraph G {\nbgcolor=\"transparent\"; nodesep=0.35; ranksep=0.55;\nnode [fontname=\"Helvetica\", fontcolor=\"#1E0A04\", color=\"#BEAAA2\", style=filled, fillcolor=\"#FFFFFF\"];\nedge [color=\"#BEAAA2\", fontcolor=\"#1E0A04\", fontname=\"Helvetica\", arrowsize=0.6];\nn_CC [label=\"(4, 4)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_CH [label=\"(0, 6)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_HC [label=\"(6, 0)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_HH [label=\"(1, 1)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_C [label=\"P2\", shape=circle];\nn_H [label=\"P2\", shape=circle];\nn_ [label=\"P1\", shape=circle];\nn_ -> n_C [label=\" C\"];\nn_ -> n_H [label=\" H\", color=\"#4E2D1C\", penwidth=3];\nn_C -> n_CC [label=\" C\"];\nn_C -> n_CH [label=\" H\", color=\"#4E2D1C\", penwidth=3];\nn_H -> n_HC [label=\" C\"];\nn_H -> n_HH [label=\" H\", color=\"#4E2D1C\", penwidth=3];\n}",
+    "ch_imperfect_info": "digraph G {\nbgcolor=\"transparent\"; nodesep=0.35; ranksep=0.55;\nnode [fontname=\"Helvetica\", fontcolor=\"#1E0A04\", color=\"#BEAAA2\", style=filled, fillcolor=\"#FFFFFF\"];\nedge [color=\"#BEAAA2\", fontcolor=\"#1E0A04\", fontname=\"Helvetica\", arrowsize=0.6];\nn_CC [label=\"(4, 4)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_CH [label=\"(0, 6)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_HC [label=\"(6, 0)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_HH [label=\"(1, 1)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_C [label=\"P2\", shape=circle, color=\"#6E4331\", penwidth=2.5];\nn_H [label=\"P2\", shape=circle, color=\"#6E4331\", penwidth=2.5];\nn_ [label=\"P1\", shape=circle];\nn_ -> n_C [label=\" C\"];\nn_ -> n_H [label=\" H\", color=\"#4E2D1C\", penwidth=3];\nn_C -> n_CC [label=\" C\"];\nn_C -> n_CH [label=\" H\", color=\"#4E2D1C\", penwidth=3];\nn_H -> n_HC [label=\" C\"];\nn_H -> n_HH [label=\" H\", color=\"#4E2D1C\", penwidth=3];\nn_C -> n_H [style=dashed, color=\"#6E4331\", dir=none, constraint=false, penwidth=2];\n}",
+    "memory_full_information": "digraph G {\nbgcolor=\"transparent\"; nodesep=0.35; ranksep=0.55;\nnode [fontname=\"Helvetica\", fontcolor=\"#1E0A04\", color=\"#BEAAA2\", style=filled, fillcolor=\"#FFFFFF\"];\nedge [color=\"#BEAAA2\", fontcolor=\"#1E0A04\", fontname=\"Helvetica\", arrowsize=0.6];\nn_LLL [label=\"(1, 3)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_LLR [label=\"(8, 4)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_LRL [label=\"(6, 1)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_LRR [label=\"(0, 2)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_RLL [label=\"(6, 5)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_RLR [label=\"(2, 2)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_RRL [label=\"(3, 4)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_RRR [label=\"(1, 1)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_LL [label=\"P1\", shape=circle];\nn_LR [label=\"P1\", shape=circle];\nn_RL [label=\"P1\", shape=circle];\nn_RR [label=\"P1\", shape=circle];\nn_L [label=\"P2\", shape=circle];\nn_R [label=\"P2\", shape=circle];\nn_ [label=\"P1\", shape=circle];\nn_ -> n_L [label=\" L\", color=\"#4E2D1C\", penwidth=3];\nn_ -> n_R [label=\" R\"];\nn_L -> n_LL [label=\" L\", color=\"#4E2D1C\", penwidth=3];\nn_L -> n_LR [label=\" R\"];\nn_R -> n_RL [label=\" L\", color=\"#4E2D1C\", penwidth=3];\nn_R -> n_RR [label=\" R\"];\nn_LL -> n_LLL [label=\" L\"];\nn_LL -> n_LLR [label=\" R\", color=\"#4E2D1C\", penwidth=3];\nn_LR -> n_LRL [label=\" L\", color=\"#4E2D1C\", penwidth=3];\nn_LR -> n_LRR [label=\" R\"];\nn_RL -> n_RLL [label=\" L\", color=\"#4E2D1C\", penwidth=3];\nn_RL -> n_RLR [label=\" R\"];\nn_RR -> n_RRL [label=\" L\", color=\"#4E2D1C\", penwidth=3];\nn_RR -> n_RRR [label=\" R\"];\n}",
+    "memory_forget_own_first_action": "digraph G {\nbgcolor=\"transparent\"; nodesep=0.35; ranksep=0.55;\nnode [fontname=\"Helvetica\", fontcolor=\"#1E0A04\", color=\"#BEAAA2\", style=filled, fillcolor=\"#FFFFFF\"];\nedge [color=\"#BEAAA2\", fontcolor=\"#1E0A04\", fontname=\"Helvetica\", arrowsize=0.6];\nn_LLL [label=\"(1, 3)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_LLR [label=\"(8, 4)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_LRL [label=\"(6, 1)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_LRR [label=\"(0, 2)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_RLL [label=\"(6, 5)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_RLR [label=\"(2, 2)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_RRL [label=\"(3, 4)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_RRR [label=\"(1, 1)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_LL [label=\"P1\", shape=circle, color=\"#6E4331\", penwidth=2.5];\nn_LR [label=\"P1\", shape=circle, color=\"#6E4331\", penwidth=2.5];\nn_RL [label=\"P1\", shape=circle, color=\"#6E4331\", penwidth=2.5];\nn_RR [label=\"P1\", shape=circle, color=\"#6E4331\", penwidth=2.5];\nn_L [label=\"P2\", shape=circle];\nn_R [label=\"P2\", shape=circle];\nn_ [label=\"P1\", shape=circle];\nn_ -> n_L [label=\" L\"];\nn_ -> n_R [label=\" R\"];\nn_L -> n_LL [label=\" L\"];\nn_L -> n_LR [label=\" R\"];\nn_R -> n_RL [label=\" L\"];\nn_R -> n_RR [label=\" R\"];\nn_LL -> n_LLL [label=\" L\"];\nn_LL -> n_LLR [label=\" R\"];\nn_LR -> n_LRL [label=\" L\"];\nn_LR -> n_LRR [label=\" R\"];\nn_RL -> n_RLL [label=\" L\"];\nn_RL -> n_RLR [label=\" R\"];\nn_RR -> n_RRL [label=\" L\"];\nn_RR -> n_RRR [label=\" R\"];\nn_LL -> n_RL [style=dashed, color=\"#6E4331\", dir=none, constraint=false, penwidth=2];\nn_LR -> n_RR [style=dashed, color=\"#6E4331\", dir=none, constraint=false, penwidth=2];\n}",
+    "memory_forget_the_stage": "digraph G {\nbgcolor=\"transparent\"; nodesep=0.35; ranksep=0.55;\nnode [fontname=\"Helvetica\", fontcolor=\"#1E0A04\", color=\"#BEAAA2\", style=filled, fillcolor=\"#FFFFFF\"];\nedge [color=\"#BEAAA2\", fontcolor=\"#1E0A04\", fontname=\"Helvetica\", arrowsize=0.6];\nn_LLL [label=\"(1, 3)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_LLR [label=\"(8, 4)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_LRL [label=\"(6, 1)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_LRR [label=\"(0, 2)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_RLL [label=\"(6, 5)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_RLR [label=\"(2, 2)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_RRL [label=\"(3, 4)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_RRR [label=\"(1, 1)\", shape=box, style=\"rounded,filled\", fillcolor=\"#F1ECEA\"];\nn_LL [label=\"P1\", shape=circle, color=\"#6E4331\", penwidth=2.5];\nn_LR [label=\"P1\", shape=circle, color=\"#6E4331\", penwidth=2.5];\nn_RL [label=\"P1\", shape=circle, color=\"#6E4331\", penwidth=2.5];\nn_RR [label=\"P1\", shape=circle, color=\"#6E4331\", penwidth=2.5];\nn_L [label=\"P2\", shape=circle];\nn_R [label=\"P2\", shape=circle];\nn_ [label=\"P1\", shape=circle, color=\"#6E4331\", penwidth=2.5];\nn_ -> n_L [label=\" L\"];\nn_ -> n_R [label=\" R\"];\nn_L -> n_LL [label=\" L\"];\nn_L -> n_LR [label=\" R\"];\nn_R -> n_RL [label=\" L\"];\nn_R -> n_RR [label=\" R\"];\nn_LL -> n_LLL [label=\" L\"];\nn_LL -> n_LLR [label=\" R\"];\nn_LR -> n_LRL [label=\" L\"];\nn_LR -> n_LRR [label=\" R\"];\nn_RL -> n_RLL [label=\" L\"];\nn_RL -> n_RLR [label=\" R\"];\nn_RR -> n_RRL [label=\" L\"];\nn_RR -> n_RRR [label=\" R\"];\nn_ -> n_LL [style=dashed, color=\"#6E4331\", dir=none, constraint=false, penwidth=2];\nn_LL -> n_LR [style=dashed, color=\"#6E4331\", dir=none, constraint=false, penwidth=2];\nn_LR -> n_RL [style=dashed, color=\"#6E4331\", dir=none, constraint=false, penwidth=2];\nn_RL -> n_RR [style=dashed, color=\"#6E4331\", dir=none, constraint=false, penwidth=2];\n}"
+  },
+  "golden_checks": [
+    {
+      "check": "3A pure Nash",
+      "expected": [
+        "HH"
+      ],
+      "got": [
+        "HH"
+      ],
+      "passed": true
+    },
+    {
+      "check": "3A Nash payoffs",
+      "expected": [
+        1,
+        1
+      ],
+      "got": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "check": "3A best joint (C,C) total 8",
+      "expected": [
+        "CC",
+        8
+      ],
+      "got": [
+        "CC",
+        8
+      ],
+      "passed": true
+    },
+    {
+      "check": "3A SPE: P2 plan",
+      "expected": {
+        "C": "H",
+        "H": "H"
+      },
+      "got": {
+        "C": "H",
+        "H": "H"
+      },
+      "passed": true
+    },
+    {
+      "check": "3A SPE: P1, path, payoffs",
+      "expected": [
+        "H",
+        [
+          "H",
+          "H"
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "got": [
+        "H",
+        [
+          "H",
+          "H"
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "check": "3B full-info path and payoffs (one tree)",
+      "expected": [
+        [
+          "L",
+          "L",
+          "R"
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "got": [
+        [
+          "L",
+          "L",
+          "R"
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "check": "3B info sets valid (full / first / stage)",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "got": [
+        true,
+        true,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "check": "3B perfect recall (full / first / stage)",
+      "expected": [
+        true,
+        false,
+        false
+      ],
+      "got": [
+        true,
+        false,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "check": "3C mixed lottery expected",
+      "expected": 1.5,
+      "got": 1.5,
+      "passed": true
+    },
+    {
+      "check": "3C fresh draws expected",
+      "expected": 4.25,
+      "got": 4.25,
+      "passed": true
+    },
+    {
+      "check": "3C recall behavioral expected",
+      "expected": 1.5,
+      "got": 1.5,
+      "passed": true
+    },
+    {
+      "check": "3C probability totals = 1 (x3)",
+      "expected": 3.0,
+      "got": 3.0,
+      "passed": true
+    },
+    {
+      "check": "4A threshold delta",
+      "expected": 0.4,
+      "got": 0.4,
+      "passed": true
+    },
+    {
+      "check": "4A d=0.2 cooperate",
+      "expected": 5.0,
+      "got": 5.0,
+      "passed": true
+    },
+    {
+      "check": "4A d=0.2 deviate",
+      "expected": 6.25,
+      "got": 6.25,
+      "passed": true
+    },
+    {
+      "check": "4A d=0.5 cooperate",
+      "expected": 8.0,
+      "got": 8.0,
+      "passed": true
+    },
+    {
+      "check": "4A d=0.5 deviate",
+      "expected": 7.0,
+      "got": 7.0,
+      "passed": true
+    },
+    {
+      "check": "4A extension d=0.2",
+      "expected": 5.05,
+      "got": 5.05,
+      "passed": true
+    },
+    {
+      "check": "4A extension d=0.5",
+      "expected": 7.75,
+      "got": 7.75,
+      "passed": true
+    },
+    {
+      "check": "4B Urgent C",
+      "expected": 1.2,
+      "got": 1.2,
+      "passed": true
+    },
+    {
+      "check": "4B Urgent H",
+      "expected": 1.0,
+      "got": 1.0,
+      "passed": true
+    },
+    {
+      "check": "4B Flexible C",
+      "expected": 1.2,
+      "got": 1.2,
+      "passed": true
+    },
+    {
+      "check": "4B Flexible H",
+      "expected": 2.0,
+      "got": 2.0,
+      "passed": true
+    },
+    {
+      "check": "5A first step fC",
+      "expected": 2.0,
+      "got": 2.0,
+      "passed": true
+    },
+    {
+      "check": "5A first step fH",
+      "expected": 3.5,
+      "got": 3.5,
+      "passed": true
+    },
+    {
+      "check": "5A first step x_next",
+      "expected": 0.48125,
+      "got": 0.48125,
+      "passed": true
+    },
+    {
+      "check": "5A F=0 after 30",
+      "expected": 0.124292,
+      "got": 0.124292,
+      "passed": true
+    },
+    {
+      "check": "5A F=2 first step",
+      "expected": 0.50625,
+      "got": 0.50625,
+      "passed": true
+    },
+    {
+      "check": "5A F=2 after 30",
+      "expected": 0.652802,
+      "got": 0.652802,
+      "passed": true
+    },
+    {
+      "check": "4A finite: (H,H) in all 3 rounds",
+      "expected": [
+        "HH",
+        "HH",
+        "HH"
+      ],
+      "got": [
+        "HH",
+        "HH",
+        "HH"
+      ],
+      "passed": true
+    },
+    {
+      "check": "4A punishment: H is a best response",
+      "expected": true,
+      "got": true,
+      "passed": true
+    },
+    {
+      "check": "4B plan is a Bayesian Nash equilibrium",
+      "expected": true,
+      "got": true,
+      "passed": true
+    },
+    {
+      "check": "5A shares stay in [0, 1]",
+      "expected": true,
+      "got": true,
+      "passed": true
+    }
+  ]
+}
